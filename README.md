@@ -78,6 +78,10 @@ The seed script maps raw exercise fields to FitVault's schema:
 - `equipment` → normalised equipment tags (`BARBELL`, `DUMBBELL`, `BODYWEIGHT`, …)
 - `force` → movement pattern (`PUSH`, `PULL`, `CARRY`)
 
+### Popular exercises
+
+`data/popular-exercises-50.json` lists 50 staple exercises from the catalogue, each with its catalogue id, English name and a proposed Polish name. It is reference content: the seed script and the app do not read it yet. The Polish names still need checking by a native speaker who trains. `name_pl_dataset` keeps the machine-translated name from `excercises_pl.json` for comparison; 43 of the 50 differ. What the list is for is an open question in czarymary.
+
 ---
 
 ## API routes

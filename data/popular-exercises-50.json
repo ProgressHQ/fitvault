@@ -1,0 +1,518 @@
+{
+  "description": "50 staple gym and home exercises from the FitVault catalogue, with reviewed Polish names. An editorial pick, not usage data.",
+  "source": "trainely_exercises.json (873 exercises, excercises-blob abd6857)",
+  "date": "2026-12-23",
+  "status": "Polish names not yet checked by a native speaker who trains; not used by the app",
+  "fields": {
+    "id": "FitVault external_id (the catalogue id)",
+    "group": "editorial group",
+    "name_en": "catalogue name",
+    "name_pl": "proposed Polish name",
+    "name_pl_dataset": "Polish name in excercises-blob/excercises_pl.json, kept for comparison",
+    "equipment": "clearer equipment label than the catalogue's",
+    "equipment_catalog": "catalogue equipment value",
+    "level": "catalogue level"
+  },
+  "exercises": [
+    {
+      "id": "Barbell_Squat",
+      "group": "Legs & glutes",
+      "name_en": "Barbell Squat",
+      "name_pl": "Przysiad ze sztangą",
+      "name_pl_dataset": "Przysiad ze sztangą",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Goblet_Squat",
+      "group": "Legs & glutes",
+      "name_en": "Goblet Squat",
+      "name_pl": "Przysiad goblet",
+      "name_pl_dataset": "Przysiad Czary",
+      "equipment": "kettlebell",
+      "equipment_catalog": "kettlebells",
+      "level": "beginner"
+    },
+    {
+      "id": "Bodyweight_Squat",
+      "group": "Legs & glutes",
+      "name_en": "Bodyweight Squat",
+      "name_pl": "Przysiad bez obciążenia",
+      "name_pl_dataset": "Przysiad z ciężarem ciała",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner"
+    },
+    {
+      "id": "Leg_Press",
+      "group": "Legs & glutes",
+      "name_en": "Leg Press",
+      "name_pl": "Wypychanie nóg na suwnicy",
+      "name_pl_dataset": "Prasa do nóg",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner"
+    },
+    {
+      "id": "Dumbbell_Lunges",
+      "group": "Legs & glutes",
+      "name_en": "Dumbbell Lunges",
+      "name_pl": "Wykroki z hantlami",
+      "name_pl_dataset": "Wykroki ze sztangą",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Split_Squat_with_Dumbbells",
+      "group": "Legs & glutes",
+      "name_en": "Split Squat with Dumbbells",
+      "name_pl": "Przysiad wykroczny z hantlami",
+      "name_pl_dataset": "Split Squat z hantlami",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Romanian_Deadlift",
+      "group": "Legs & glutes",
+      "name_en": "Romanian Deadlift",
+      "name_pl": "Rumuński martwy ciąg",
+      "name_pl_dataset": "Rumuński martwy ciąg",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "intermediate"
+    },
+    {
+      "id": "Barbell_Hip_Thrust",
+      "group": "Legs & glutes",
+      "name_en": "Barbell Hip Thrust",
+      "name_pl": "Hip thrust ze sztangą",
+      "name_pl_dataset": "Wypchnięcie biodra ze sztangą",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "intermediate"
+    },
+    {
+      "id": "Single_Leg_Glute_Bridge",
+      "group": "Legs & glutes",
+      "name_en": "Single Leg Glute Bridge",
+      "name_pl": "Mostek biodrowy na jednej nodze",
+      "name_pl_dataset": "Mostek pośladkowy z pojedynczą nogą",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner"
+    },
+    {
+      "id": "Leg_Extensions",
+      "group": "Legs & glutes",
+      "name_en": "Leg Extensions",
+      "name_pl": "Prostowanie nóg na maszynie",
+      "name_pl_dataset": "Przedłużenia nóg",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner"
+    },
+    {
+      "id": "Lying_Leg_Curls",
+      "group": "Legs & glutes",
+      "name_en": "Lying Leg Curls",
+      "name_pl": "Uginanie nóg leżąc na maszynie",
+      "name_pl_dataset": "Leżące uginanie nóg",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner"
+    },
+    {
+      "id": "Standing_Calf_Raises",
+      "group": "Legs & glutes",
+      "name_en": "Standing Calf Raises",
+      "name_pl": "Wspięcia na palce stojąc",
+      "name_pl_dataset": "Unoszenie łydek na stojąco",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner"
+    },
+    {
+      "id": "Barbell_Deadlift",
+      "group": "Back",
+      "name_en": "Barbell Deadlift",
+      "name_pl": "Martwy ciąg ze sztangą",
+      "name_pl_dataset": "Martwy ciąg ze sztangą",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "intermediate"
+    },
+    {
+      "id": "Pullups",
+      "group": "Back",
+      "name_en": "Pullups",
+      "name_pl": "Podciąganie na drążku nachwytem",
+      "name_pl_dataset": "Podciągnięcia",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner"
+    },
+    {
+      "id": "Chin-Up",
+      "group": "Back",
+      "name_en": "Chin-Up",
+      "name_pl": "Podciąganie na drążku podchwytem",
+      "name_pl_dataset": "Podciąganie",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner"
+    },
+    {
+      "id": "Wide-Grip_Lat_Pulldown",
+      "group": "Back",
+      "name_en": "Wide-Grip Lat Pulldown",
+      "name_pl": "Ściąganie drążka wyciągu górnego szerokim chwytem",
+      "name_pl_dataset": "Podciąganie najszerszego pasma z szerokim uchwytem",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner"
+    },
+    {
+      "id": "Seated_Cable_Rows",
+      "group": "Back",
+      "name_en": "Seated Cable Rows",
+      "name_pl": "Wiosłowanie na wyciągu dolnym siedząc",
+      "name_pl_dataset": "Siedzące rzędy kabli",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner"
+    },
+    {
+      "id": "Bent_Over_Barbell_Row",
+      "group": "Back",
+      "name_en": "Bent Over Barbell Row",
+      "name_pl": "Wiosłowanie sztangą w opadzie tułowia",
+      "name_pl_dataset": "Wiosłowanie ze sztangą w pochyleniu",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner"
+    },
+    {
+      "id": "One-Arm_Dumbbell_Row",
+      "group": "Back",
+      "name_en": "One-Arm Dumbbell Row",
+      "name_pl": "Wiosłowanie hantlem jednorącz",
+      "name_pl_dataset": "Wiersz z hantlami na jednej ręce",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Hyperextensions_Back_Extensions",
+      "group": "Back",
+      "name_en": "Hyperextensions (Back Extensions)",
+      "name_pl": "Prostowanie tułowia na ławce rzymskiej",
+      "name_pl_dataset": "Przeprosty (przeprosty pleców)",
+      "equipment": "back-extension bench",
+      "equipment_catalog": "other",
+      "level": "beginner"
+    },
+    {
+      "id": "Barbell_Bench_Press_-_Medium_Grip",
+      "group": "Chest",
+      "name_en": "Barbell Bench Press - Medium Grip",
+      "name_pl": "Wyciskanie sztangi na ławce płaskiej – średni chwyt",
+      "name_pl_dataset": "Wyciskanie sztangi na ławce – średni chwyt",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Dumbbell_Bench_Press",
+      "group": "Chest",
+      "name_en": "Dumbbell Bench Press",
+      "name_pl": "Wyciskanie hantli na ławce płaskiej",
+      "name_pl_dataset": "Wyciskanie sztangi na ławce",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Incline_Dumbbell_Press",
+      "group": "Chest",
+      "name_en": "Incline Dumbbell Press",
+      "name_pl": "Wyciskanie hantli na ławce skośnej",
+      "name_pl_dataset": "Wyciskanie hantli w pozycji pochylonej",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+      "group": "Chest",
+      "name_en": "Barbell Incline Bench Press - Medium Grip",
+      "name_pl": "Wyciskanie sztangi na ławce skośnej – średni chwyt",
+      "name_pl_dataset": "Wyciskanie sztangi na ławce skośnej – średni chwyt",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Pushups",
+      "group": "Chest",
+      "name_en": "Pushups",
+      "name_pl": "Pompki",
+      "name_pl_dataset": "Pompki",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner"
+    },
+    {
+      "id": "Dips_-_Chest_Version",
+      "group": "Chest",
+      "name_en": "Dips - Chest Version",
+      "name_pl": "Pompki na poręczach – wersja na klatkę",
+      "name_pl_dataset": "Dipy - wersja na klatkę piersiową",
+      "equipment": "parallel bars",
+      "equipment_catalog": "other",
+      "level": "intermediate"
+    },
+    {
+      "id": "Dumbbell_Flyes",
+      "group": "Chest",
+      "name_en": "Dumbbell Flyes",
+      "name_pl": "Rozpiętki z hantlami",
+      "name_pl_dataset": "Hantle latają",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Standing_Military_Press",
+      "group": "Shoulders",
+      "name_en": "Standing Military Press",
+      "name_pl": "Wyciskanie żołnierskie stojąc",
+      "name_pl_dataset": "Stała prasa wojskowa",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Dumbbell_Shoulder_Press",
+      "group": "Shoulders",
+      "name_en": "Dumbbell Shoulder Press",
+      "name_pl": "Wyciskanie hantli nad głowę",
+      "name_pl_dataset": "Wyciskanie ramion ze hantlami",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "intermediate"
+    },
+    {
+      "id": "Side_Lateral_Raise",
+      "group": "Shoulders",
+      "name_en": "Side Lateral Raise",
+      "name_pl": "Unoszenie hantli bokiem",
+      "name_pl_dataset": "Uniesienie boczne w bok",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Reverse_Flyes",
+      "group": "Shoulders",
+      "name_en": "Reverse Flyes",
+      "name_pl": "Odwrotne rozpiętki z hantlami",
+      "name_pl_dataset": "Odwrotne muchy",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Face_Pull",
+      "group": "Shoulders",
+      "name_en": "Face Pull",
+      "name_pl": "Przyciąganie liny do twarzy (face pull)",
+      "name_pl_dataset": "Przyciąganie twarzy",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "intermediate"
+    },
+    {
+      "id": "Barbell_Curl",
+      "group": "Arms",
+      "name_en": "Barbell Curl",
+      "name_pl": "Uginanie ramion ze sztangą",
+      "name_pl_dataset": "Uginanie sztangi",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Hammer_Curls",
+      "group": "Arms",
+      "name_en": "Hammer Curls",
+      "name_pl": "Uginanie ramion z hantlami chwytem młotkowym",
+      "name_pl_dataset": "Loki młotkowe",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Preacher_Curl",
+      "group": "Arms",
+      "name_en": "Preacher Curl",
+      "name_pl": "Uginanie ramion na modlitewniku",
+      "name_pl_dataset": "Kaznodzieja Curl",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner"
+    },
+    {
+      "id": "Triceps_Pushdown_-_Rope_Attachment",
+      "group": "Arms",
+      "name_en": "Triceps Pushdown - Rope Attachment",
+      "name_pl": "Prostowanie ramion na wyciągu z liną",
+      "name_pl_dataset": "Wyciskanie tricepsów – mocowanie do liny",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner"
+    },
+    {
+      "id": "EZ-Bar_Skullcrusher",
+      "group": "Arms",
+      "name_en": "EZ-Bar Skullcrusher",
+      "name_pl": "Wyciskanie francuskie sztangą łamaną leżąc",
+      "name_pl_dataset": "Kruszarka Czaszek EZ-Bar",
+      "equipment": "EZ curl bar",
+      "equipment_catalog": "e-z curl bar",
+      "level": "beginner"
+    },
+    {
+      "id": "Plank",
+      "group": "Core",
+      "name_en": "Plank",
+      "name_pl": "Deska",
+      "name_pl_dataset": "Deska",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner"
+    },
+    {
+      "id": "Crunches",
+      "group": "Core",
+      "name_en": "Crunches",
+      "name_pl": "Brzuszki",
+      "name_pl_dataset": "Skurcze",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner"
+    },
+    {
+      "id": "Hanging_Leg_Raise",
+      "group": "Core",
+      "name_en": "Hanging Leg Raise",
+      "name_pl": "Unoszenie nóg w zwisie",
+      "name_pl_dataset": "Unoszenie nóg w zwisie",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "expert"
+    },
+    {
+      "id": "Russian_Twist",
+      "group": "Core",
+      "name_en": "Russian Twist",
+      "name_pl": "Skręty tułowia siedząc (russian twist)",
+      "name_pl_dataset": "Rosyjski zwrot",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "intermediate"
+    },
+    {
+      "id": "Ab_Roller",
+      "group": "Core",
+      "name_en": "Ab Roller",
+      "name_pl": "Rollout na kółku do ćwiczeń brzucha",
+      "name_pl_dataset": "Wałek do brzucha",
+      "equipment": "ab wheel",
+      "equipment_catalog": "other",
+      "level": "intermediate"
+    },
+    {
+      "id": "Mountain_Climbers",
+      "group": "Core",
+      "name_en": "Mountain Climbers",
+      "name_pl": "Wspinacz (mountain climbers)",
+      "name_pl_dataset": "Wspinacze górscy",
+      "equipment": "body only",
+      "equipment_catalog": null,
+      "level": "beginner"
+    },
+    {
+      "id": "Dead_Bug",
+      "group": "Core",
+      "name_en": "Dead Bug",
+      "name_pl": "Martwy robak (dead bug)",
+      "name_pl_dataset": "Martwy Bug",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner"
+    },
+    {
+      "id": "Dips_-_Triceps_Version",
+      "group": "Conditioning",
+      "name_en": "Dips - Triceps Version",
+      "name_pl": "Pompki na poręczach – wersja na triceps",
+      "name_pl_dataset": "Dipy - wersja na triceps",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner"
+    },
+    {
+      "id": "One-Arm_Kettlebell_Swings",
+      "group": "Conditioning",
+      "name_en": "One-Arm Kettlebell Swings",
+      "name_pl": "Swing kettlebellem jednorącz",
+      "name_pl_dataset": "Huśtawki z kettlebellem na jednej ręce",
+      "equipment": "kettlebell",
+      "equipment_catalog": "kettlebells",
+      "level": "intermediate"
+    },
+    {
+      "id": "Rope_Jumping",
+      "group": "Conditioning",
+      "name_en": "Rope Jumping",
+      "name_pl": "Skakanka",
+      "name_pl_dataset": "Skoki na linie",
+      "equipment": "jump rope",
+      "equipment_catalog": "other",
+      "level": "intermediate"
+    },
+    {
+      "id": "Running_Treadmill",
+      "group": "Conditioning",
+      "name_en": "Running, Treadmill",
+      "name_pl": "Bieg na bieżni",
+      "name_pl_dataset": "Bieganie, bieżnia",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner"
+    },
+    {
+      "id": "Rowing_Stationary",
+      "group": "Conditioning",
+      "name_en": "Rowing, Stationary",
+      "name_pl": "Wiosłowanie na ergometrze",
+      "name_pl_dataset": "Wioślarstwo, stacjonarny",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "intermediate"
+    },
+    {
+      "id": "Bicycling_Stationary",
+      "group": "Conditioning",
+      "name_en": "Bicycling, Stationary",
+      "name_pl": "Jazda na rowerze stacjonarnym",
+      "name_pl_dataset": "Jazda na rowerze, stacjonarny",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner"
+    }
+  ]
+}
