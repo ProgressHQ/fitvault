@@ -1,0 +1,2342 @@
+{
+  "description": "100 staple gym and home exercises from the FitVault catalogue, with proposed Polish names and instructions. An editorial pick, not usage data.",
+  "source": "trainely_exercises.json (873 exercises, excercises-blob abd6857)",
+  "date": "2026-12-28",
+  "status": "Polish names and instructions not yet checked by a native speaker who trains; not used by the app",
+  "fields": {
+    "id": "FitVault external_id (the catalogue id)",
+    "group": "editorial group",
+    "name_en": "catalogue name",
+    "name_pl": "proposed Polish name",
+    "name_pl_dataset": "Polish name in excercises-blob/excercises_pl.json, kept for comparison",
+    "equipment": "clearer equipment label than the catalogue's",
+    "equipment_catalog": "catalogue equipment value",
+    "level": "catalogue level",
+    "instructions_en": "catalogue English instructions (trainely_exercises.json), verbatim",
+    "instructions_pl": "proposed Polish instructions, written from the English step by step (not the catalogue's machine translation); metric units, no references to sections that don't exist",
+    "instructions_source": "set only where the catalogue has no instructions and they were written for this list"
+  },
+  "exercises": [
+    {
+      "id": "Barbell_Squat",
+      "group": "Legs & glutes",
+      "name_en": "Barbell Squat",
+      "name_pl": "Przysiad ze sztangą",
+      "name_pl_dataset": "Przysiad ze sztangą",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner",
+      "instructions_en": [
+        "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack to just below shoulder level. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+        "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head up at all times and also maintain a straight back. This will be your starting position. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances discussed in the foot stances section).",
+        "Begin to slowly lower the bar by bending the knees and hips as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees. Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+        "Begin to raise the bar as you exhale by pushing the floor with the heel of your foot as you straighten the legs again and go back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Ćwiczenie najlepiej wykonywać w klatce do przysiadów (rack), ze względów bezpieczeństwa. Ustaw sztangę na stojakach tuż poniżej wysokości barków. Gdy wysokość jest dobrana, a sztanga obciążona, wejdź pod gryf i ułóż go na tylnej części barków, nieco poniżej szyi.",
+        "Chwyć gryf obiema rękami po bokach i zdejmij go ze stojaków, wypychając go nogami i jednocześnie prostując tułów.",
+        "Odejdź od stojaków i ustaw stopy na szerokość barków, palcami lekko na zewnątrz. Przez cały czas trzymaj głowę uniesioną, a plecy proste. To pozycja wyjściowa.",
+        "Powoli opuszczaj sztangę, uginając kolana i biodra, z wyprostowaną sylwetką i uniesioną głową. Schodź, aż kąt między udem a łydką będzie nieco mniejszy niż 90 stopni. Podczas opuszczania wykonuj wdech. Kolana prowadź w linii palców stóp.",
+        "Na wydechu unieś sztangę, odpychając podłogę piętami i prostując nogi, aż wrócisz do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Goblet_Squat",
+      "group": "Legs & glutes",
+      "name_en": "Goblet Squat",
+      "name_pl": "Przysiad goblet",
+      "name_pl_dataset": "Przysiad Czary",
+      "equipment": "kettlebell",
+      "equipment_catalog": "kettlebells",
+      "level": "beginner",
+      "instructions_en": [
+        "Stand holding a light kettlebell by the horns close to your chest. This will be your starting position.",
+        "Squat down between your legs until your hamstrings are on your calves. Keep your chest and head up and your back straight.",
+        "At the bottom position, pause and use your elbows to push your knees out. Return to the starting position, and repeat for 10-20 repetitions."
+      ],
+      "instructions_pl": [
+        "Stań, trzymając lekki kettlebell za rączkę (rogi) blisko klatki piersiowej. To pozycja wyjściowa.",
+        "Zejdź do przysiadu między nogami, aż tył ud oprze się o łydki. Klatka piersiowa i głowa pozostają uniesione, a plecy proste.",
+        "W dolnej pozycji zatrzymaj się i łokciami rozepchnij kolana na zewnątrz. Wróć do pozycji wyjściowej i powtórz 10–20 razy."
+      ]
+    },
+    {
+      "id": "Bodyweight_Squat",
+      "group": "Legs & glutes",
+      "name_en": "Bodyweight Squat",
+      "name_pl": "Przysiad bez obciążenia",
+      "name_pl_dataset": "Przysiad z ciężarem ciała",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "Stand with your feet shoulder width apart. You can place your hands behind your head. This will be your starting position.",
+        "Begin the movement by flexing your knees and hips, sitting back with your hips.",
+        "Continue down to full depth if you are able,and quickly reverse the motion until you return to the starting position. As you squat, keep your head and chest up and push your knees out."
+      ],
+      "instructions_pl": [
+        "Stań ze stopami na szerokość barków. Możesz spleść dłonie za głową. To pozycja wyjściowa.",
+        "Rozpocznij ruch, uginając kolana i biodra i cofając biodra, jakbyś siadał na krześle.",
+        "Zejdź tak nisko, jak potrafisz, po czym sprawnie wróć do pozycji wyjściowej. W trakcie przysiadu trzymaj uniesioną głowę i klatkę piersiową, a kolana wypychaj na zewnątrz."
+      ]
+    },
+    {
+      "id": "Leg_Press",
+      "group": "Legs & glutes",
+      "name_en": "Leg Press",
+      "name_pl": "Wypychanie nóg na suwnicy",
+      "name_pl_dataset": "Prasa do nóg",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "Using a leg press machine, sit down on the machine and place your legs on the platform directly in front of you at a medium (shoulder width) foot stance. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances described in the foot positioning section).",
+        "Lower the safety bars holding the weighted platform in place and press the platform all the way up until your legs are fully extended in front of you. Tip: Make sure that you do not lock your knees. Your torso and the legs should make a perfect 90-degree angle. This will be your starting position.",
+        "As you inhale, slowly lower the platform until your upper and lower legs make a 90-degree angle.",
+        "Pushing mainly with the heels of your feet and using the quadriceps go back to the starting position as you exhale.",
+        "Repeat for the recommended amount of repetitions and ensure to lock the safety pins properly once you are done. You do not want that platform falling on you fully loaded."
+      ],
+      "instructions_pl": [
+        "Usiądź na suwnicy do wypychania nóg i ustaw stopy na platformie przed sobą, na szerokość barków.",
+        "Zwolnij blokady zabezpieczające platformę i wypchnij ją do góry, aż nogi będą wyprostowane. Nie blokuj kolan. Tułów i nogi powinny tworzyć kąt prosty. To pozycja wyjściowa.",
+        "Na wdechu powoli opuszczaj platformę, aż udo i podudzie utworzą kąt 90 stopni.",
+        "Na wydechu wróć do pozycji wyjściowej, odpychając platformę głównie piętami, pracą mięśni czworogłowych.",
+        "Powtórz zalecaną liczbę razy, a po zakończeniu starannie zablokuj zabezpieczenia, tak aby obciążona platforma nie mogła opaść."
+      ]
+    },
+    {
+      "id": "Dumbbell_Lunges",
+      "group": "Legs & glutes",
+      "name_en": "Dumbbell Lunges",
+      "name_pl": "Wykroki z hantlami",
+      "name_pl_dataset": "Wykroki ze sztangą",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Stand with your torso upright holding two dumbbells in your hands by your sides. This will be your starting position.",
+        "Step forward with your right leg around 2 feet or so from the foot being left stationary behind and lower your upper body down, while keeping the torso upright and maintaining balance. Inhale as you go down. Note: As in the other exercises, do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. Make sure that you keep your front shin perpendicular to the ground.",
+        "Using mainly the heel of your foot, push up and go back to the starting position as you exhale.",
+        "Repeat the movement for the recommended amount of repetitions and then perform with the left leg."
+      ],
+      "instructions_pl": [
+        "Stań wyprostowany, trzymając hantle w opuszczonych rękach po bokach ciała. To pozycja wyjściowa.",
+        "Zrób prawą nogą krok w przód na około 60 cm, zostawiając lewą stopę w miejscu, i opuść ciało, utrzymując wyprostowany tułów i równowagę. Podczas opuszczania wykonuj wdech. Kolano nogi wykrocznej nie powinno wychodzić przed palce, a piszczel powinna pozostać prostopadła do podłoża.",
+        "Na wydechu odepchnij się głównie piętą przedniej nogi i wróć do pozycji wyjściowej.",
+        "Wykonaj zalecaną liczbę powtórzeń, a następnie powtórz ćwiczenie lewą nogą."
+      ]
+    },
+    {
+      "id": "Split_Squat_with_Dumbbells",
+      "group": "Legs & glutes",
+      "name_en": "Split Squat with Dumbbells",
+      "name_pl": "Przysiad wykroczny z hantlami",
+      "name_pl_dataset": "Split Squat z hantlami",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Position yourself into a staggered stance with the rear foot elevated and front foot forward.",
+        "Hold a dumbbell in each hand, letting them hang at the sides. This will be your starting position.",
+        "Begin by descending, flexing your knee and hip to lower your body down. Maintain good posture througout the movement. Keep the front knee in line with the foot as you perform the exercise.",
+        "At the bottom of the movement, drive through the heel to extend the knee and hip to return to the starting position."
+      ],
+      "instructions_pl": [
+        "Ustaw się w rozkroku wykrocznym, z tylną stopą opartą na podwyższeniu i przednią stopą wysuniętą do przodu.",
+        "Trzymaj hantle w obu rękach, swobodnie opuszczone po bokach. To pozycja wyjściowa.",
+        "Opuszczaj ciało, uginając kolano i biodro przedniej nogi. Przez cały ruch utrzymuj prawidłową postawę, a przednie kolano prowadź w linii stopy.",
+        "W dolnej pozycji odepchnij się piętą przedniej nogi, prostując kolano i biodro, i wróć do pozycji wyjściowej."
+      ]
+    },
+    {
+      "id": "Romanian_Deadlift",
+      "group": "Legs & glutes",
+      "name_en": "Romanian Deadlift",
+      "name_pl": "Rumuński martwy ciąg",
+      "name_pl_dataset": "Rumuński martwy ciąg",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "intermediate",
+      "instructions_en": [
+        "Put a barbell in front of you on the ground and grab it using a pronated (palms facing down) grip that a little wider than shoulder width. Tip: Depending on the weight used, you may need wrist wraps to perform the exercise and also a raised platform in order to allow for better range of motion.",
+        "Bend the knees slightly and keep the shins vertical, hips back and back straight. This will be your starting position.",
+        "Keeping your back and arms completely straight at all times, use your hips to lift the bar as you exhale. Tip: The movement should not be fast but steady and under control.",
+        "Once you are standing completely straight up, lower the bar by pushing the hips back, only slightly bending the knees, unlike when squatting. Tip: Take a deep breath at the start of the movement and keep your chest up. Hold your breath as you lower and exhale as you complete the movement.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Połóż sztangę na podłodze przed sobą i chwyć ją nachwytem (dłonie skierowane w dół), nieco szerzej niż na szerokość barków. W zależności od ciężaru mogą przydać się paski na nadgarstki, a podwyższenie pozwoli na większy zakres ruchu.",
+        "Lekko ugnij kolana, utrzymując piszczele pionowo, biodra cofnięte, a plecy proste. To pozycja wyjściowa.",
+        "Przez cały czas utrzymując proste plecy i ręce, na wydechu unieś sztangę pracą bioder. Ruch powinien być płynny i kontrolowany, nie szybki.",
+        "Gdy staniesz w pełnym wyproście, opuść sztangę, cofając biodra i tylko nieznacznie uginając kolana, inaczej niż w przysiadzie. Na początku ruchu weź głęboki wdech i trzymaj klatkę piersiową uniesioną. Wstrzymaj oddech podczas opuszczania i zrób wydech przy powrocie.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Barbell_Hip_Thrust",
+      "group": "Legs & glutes",
+      "name_en": "Barbell Hip Thrust",
+      "name_pl": "Hip thrust ze sztangą",
+      "name_pl_dataset": "Wypchnięcie biodra ze sztangą",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "intermediate",
+      "instructions_en": [
+        "Begin seated on the ground with a bench directly behind you. Have a loaded barbell over your legs. Using a fat bar or having a pad on the bar can greatly reduce the discomfort caused by this exercise.",
+        "Roll the bar so that it is directly above your hips, and lean back against the bench so that your shoulder blades are near the top of it.",
+        "Begin the movement by driving through your feet, extending your hips vertically through the bar. Your weight should be supported by your shoulder blades and your feet. Extend as far as possible, then reverse the motion to return to the starting position."
+      ],
+      "instructions_pl": [
+        "Usiądź na podłodze, plecami tuż przy ławce. Obciążona sztanga leży na twoich nogach. Gruby gryf lub nakładka na gryf znacznie zmniejszą dyskomfort.",
+        "Przetocz sztangę tak, aby znalazła się dokładnie nad biodrami, i oprzyj się plecami o ławkę, tak aby łopatki znalazły się blisko jej krawędzi.",
+        "Odpychając się stopami, unieś biodra pionowo w górę razem ze sztangą. Ciężar ciała spoczywa na łopatkach i stopach. Wyprostuj biodra najbardziej, jak się da, po czym wróć do pozycji wyjściowej."
+      ]
+    },
+    {
+      "id": "Single_Leg_Glute_Bridge",
+      "group": "Legs & glutes",
+      "name_en": "Single Leg Glute Bridge",
+      "name_pl": "Mostek biodrowy na jednej nodze",
+      "name_pl_dataset": "Mostek pośladkowy z pojedynczą nogą",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "Lay on the floor with your feet flat and knees bent.",
+        "Raise one leg off of the ground, pulling the knee to your chest. This will be your starting position.",
+        "Execute the movement by driving through the heel, extending your hip upward and raising your glutes off of the ground.",
+        "Extend as far as possible, pause and then return to the starting position."
+      ],
+      "instructions_pl": [
+        "Połóż się na podłodze na plecach, z ugiętymi kolanami i stopami opartymi płasko o podłoże.",
+        "Unieś jedną nogę i przyciągnij kolano do klatki piersiowej. To pozycja wyjściowa.",
+        "Odpychając się piętą nogi opartej o podłogę, wypchnij biodra w górę i unieś pośladki nad podłoże.",
+        "Unieś biodra najwyżej, jak się da, zatrzymaj się na chwilę i wróć do pozycji wyjściowej."
+      ]
+    },
+    {
+      "id": "Leg_Extensions",
+      "group": "Legs & glutes",
+      "name_en": "Leg Extensions",
+      "name_pl": "Prostowanie nóg na maszynie",
+      "name_pl_dataset": "Przedłużenia nóg",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "For this exercise you will need to use a leg extension machine. First choose your weight and sit on the machine with your legs under the pad (feet pointed forward) and the hands holding the side bars. This will be your starting position. Tip: You will need to adjust the pad so that it falls on top of your lower leg (just above your feet). Also, make sure that your legs form a 90-degree angle between the lower and upper leg. If the angle is less than 90-degrees then that means the knee is over the toes which in turn creates undue stress at the knee joint. If the machine is designed that way, either look for another machine or just make sure that when you start executing the exercise you stop going down once you hit the 90-degree angle.",
+        "Using your quadriceps, extend your legs to the maximum as you exhale. Ensure that the rest of the body remains stationary on the seat. Pause a second on the contracted position.",
+        "Slowly lower the weight back to the original position as you inhale, ensuring that you do not go past the 90-degree angle limit.",
+        "Repeat for the recommended amount of times."
+      ],
+      "instructions_pl": [
+        "Wybierz obciążenie na maszynie do prostowania nóg i usiądź tak, aby nogi znalazły się pod wałkiem (stopy skierowane do przodu), a dłonie trzymały boczne uchwyty. Ustaw wałek tak, aby opierał się na dolnej części podudzi, tuż nad stopami. Kąt między udem a podudziem powinien wynosić 90 stopni. Jeśli maszyna pozwala zejść niżej, zatrzymuj ruch na 90 stopniach. To pozycja wyjściowa.",
+        "Na wydechu wyprostuj nogi do końca pracą mięśni czworogłowych. Reszta ciała pozostaje nieruchomo na siedzisku. Zatrzymaj się na sekundę w pozycji skurczu.",
+        "Na wdechu powoli opuść ciężar do pozycji wyjściowej, nie schodząc poniżej kąta 90 stopni.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Lying_Leg_Curls",
+      "group": "Legs & glutes",
+      "name_en": "Lying Leg Curls",
+      "name_pl": "Uginanie nóg leżąc na maszynie",
+      "name_pl_dataset": "Leżące uginanie nóg",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "Adjust the machine lever to fit your height and lie face down on the leg curl machine with the pad of the lever on the back of your legs (just a few inches under the calves). Tip: Preferably use a leg curl machine that is angled as opposed to flat since an angled position is more favorable for hamstrings recruitment.",
+        "Keeping the torso flat on the bench, ensure your legs are fully stretched and grab the side handles of the machine. Position your toes straight (or you can also use any of the other two stances described on the foot positioning section). This will be your starting position.",
+        "As you exhale, curl your legs up as far as possible without lifting the upper legs from the pad. Once you hit the fully contracted position, hold it for a second.",
+        "As you inhale, bring the legs back to the initial position. Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Dopasuj ramię maszyny do swojego wzrostu i połóż się na brzuchu na maszynie do uginania nóg tak, aby wałek opierał się na tylnej części nóg, kilka centymetrów poniżej łydek. Lepiej sprawdza się maszyna ze skośnym siedziskiem niż płaska, bo mocniej angażuje mięśnie dwugłowe ud.",
+        "Trzymając tułów płasko na ławce, wyprostuj nogi do końca i chwyć boczne uchwyty maszyny. Stopy skieruj prosto. To pozycja wyjściowa.",
+        "Na wydechu ugnij nogi najmocniej, jak się da, nie odrywając ud od ławki. W pełnym skurczu zatrzymaj się na sekundę.",
+        "Na wdechu wróć do pozycji wyjściowej. Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Standing_Calf_Raises",
+      "group": "Legs & glutes",
+      "name_en": "Standing Calf Raises",
+      "name_pl": "Wspięcia na palce stojąc",
+      "name_pl_dataset": "Unoszenie łydek na stojąco",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "Adjust the padded lever of the calf raise machine to fit your height.",
+        "Place your shoulders under the pads provided and position your toes facing forward (or using any of the two other positions described at the beginning of the chapter). The balls of your feet should be secured on top of the calf block with the heels extending off it. Push the lever up by extending your hips and knees until your torso is standing erect. The knees should be kept with a slight bend; never locked. Toes should be facing forward, outwards or inwards as described at the beginning of the chapter. This will be your starting position.",
+        "Raise your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position by a second before you start to go back down.",
+        "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Dopasuj wysokość ramion maszyny do wspięć na palce do swojego wzrostu.",
+        "Wejdź barkami pod poduszki i ustaw stopy palcami do przodu. Przednia część stóp stoi na podeście, a pięty wystają poza jego krawędź. Wypchnij ramiona maszyny w górę, prostując biodra i kolana, aż staniesz wyprostowany. Kolana pozostają lekko ugięte, nigdy zablokowane. To pozycja wyjściowa.",
+        "Na wydechu unieś pięty jak najwyżej, prostując stawy skokowe i napinając łydki. Kolana przez cały czas pozostają nieruchome. Zatrzymaj się na sekundę w pozycji skurczu.",
+        "Na wdechu powoli opuść pięty, aż poczujesz rozciągnięcie łydek.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Front_Barbell_Squat",
+      "group": "Legs & glutes",
+      "name_en": "Front Barbell Squat",
+      "name_pl": "Przysiad przedni ze sztangą",
+      "name_pl_dataset": "Przysiad ze sztangą przodem",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "expert",
+      "instructions_en": [
+        "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, bring your arms up under the bar while keeping the elbows high and the upper arm slightly above parallel to the floor. Rest the bar on top of the deltoids and cross your arms while grasping the bar for total control.",
+        "Lift the bar off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head up at all times as looking down will get you off balance and also maintain a straight back. This will be your starting position. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances described in the foot positioning section).",
+        "Begin to slowly lower the bar by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+        "Begin to raise the bar as you exhale by pushing the floor mainly with the middle of your foot as you straighten the legs again and go back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Ćwiczenie najlepiej wykonywać w klatce do przysiadów (rack), ze względów bezpieczeństwa. Ustaw sztangę na wysokości dopasowanej do swojego wzrostu. Gdy wysokość jest dobrana, a sztanga obciążona, wsuń ręce pod gryf, z łokciami wysoko i ramionami nieco powyżej poziomu. Oprzyj gryf na przednich aktonach mięśni naramiennych i skrzyżuj ręce, trzymając gryf dla pełnej kontroli.",
+        "Zdejmij sztangę ze stojaków, wypychając ją nogami i jednocześnie prostując tułów.",
+        "Odejdź od stojaków i ustaw stopy na szerokość barków, palcami lekko na zewnątrz. Przez cały czas trzymaj głowę uniesioną, bo patrzenie w dół zaburza równowagę, a plecy proste. To pozycja wyjściowa.",
+        "Powoli opuszczaj sztangę, uginając kolana, z wyprostowaną sylwetką i uniesioną głową. Schodź, aż kąt między udem a łydką będzie nieco mniejszy niż 90 stopni, czyli uda zejdą poniżej poziomu. Podczas opuszczania wykonuj wdech. Kolana prowadź w linii palców stóp.",
+        "Na wydechu unieś sztangę, odpychając podłogę głównie środkiem stopy i prostując nogi, aż wrócisz do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Hack_Squat",
+      "group": "Legs & glutes",
+      "name_en": "Hack Squat",
+      "name_pl": "Przysiad na maszynie hack",
+      "name_pl_dataset": "Hack-przysiad",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "Place the back of your torso against the back pad of the machine and hook your shoulders under the shoulder pads provided.",
+        "Position your legs in the platform using a shoulder width medium stance with the toes slightly pointed out. Tip: Keep your head up at all times and also maintain the back on the pad at all times.",
+        "Place your arms on the side handles of the machine and disengage the safety bars (which on most designs is done by moving the side handles from a facing front position to a diagonal position).",
+        "Now straighten your legs without locking the knees. This will be your starting position. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances described in the foot positioning section).",
+        "Begin to slowly lower the unit by bending the knees as you maintain a straight posture with the head up (back on the pad at all times). Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+        "Begin to raise the unit as you exhale by pushing the floor with mainly with the heel of your foot as you straighten the legs again and go back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Oprzyj plecy o oparcie maszyny i wsuń barki pod poduszki.",
+        "Ustaw stopy na platformie na szerokość barków, palcami lekko na zewnątrz. Przez cały czas trzymaj głowę uniesioną, a plecy oparte o oparcie.",
+        "Chwyć boczne uchwyty maszyny i zwolnij blokady zabezpieczające (w większości maszyn obraca się w tym celu uchwyty z pozycji na wprost do skosu).",
+        "Wyprostuj nogi, nie blokując kolan. To pozycja wyjściowa.",
+        "Powoli opuszczaj się, uginając kolana, z wyprostowaną sylwetką, uniesioną głową i plecami cały czas na oparciu. Schodź, aż kąt między udem a łydką będzie nieco mniejszy niż 90 stopni, czyli uda zejdą poniżej poziomu. Podczas opuszczania wykonuj wdech. Kolana prowadź w linii palców stóp.",
+        "Na wydechu wypchnij się w górę, odpychając platformę głównie piętami i prostując nogi, aż wrócisz do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Sumo_Deadlift",
+      "group": "Legs & glutes",
+      "name_en": "Sumo Deadlift",
+      "name_pl": "Martwy ciąg sumo",
+      "name_pl_dataset": "Martwy ciąg sumo",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "intermediate",
+      "instructions_en": [
+        "Begin with a bar loaded on the ground. Approach the bar so that the bar intersects the middle of the feet. The feet should be set very wide, near the collars. Bend at the hips to grip the bar. The arms should be directly below the shoulders, inside the legs, and you can use a pronated grip, a mixed grip, or hook grip. Relax the shoulders, which in effect lengthens your arms.",
+        "Take a breath, and then lower your hips, looking forward with your head with your chest up. Drive through the floor, spreading your feet apart, with your weight on the back half of your feet. Extend through the hips and knees.",
+        "As the bar passes through the knees, lean back and drive the hips into the bar, pulling your shoulder blades together.",
+        "Return the weight to the ground by bending at the hips and controlling the weight on the way down."
+      ],
+      "instructions_pl": [
+        "Zacznij od obciążonej sztangi leżącej na podłodze. Podejdź tak, aby gryf znalazł się nad środkiem stóp. Stopy rozstaw bardzo szeroko, blisko zacisków. Pochyl się w biodrach i chwyć gryf. Ręce są dokładnie pod barkami, wewnątrz nóg. Możesz użyć nachwytu, chwytu mieszanego albo chwytu hakowego. Rozluźnij barki, co w praktyce wydłuża ręce.",
+        "Weź wdech i obniż biodra, patrząc przed siebie, z uniesioną klatką piersiową. Wypychaj podłogę, jakbyś rozsuwał stopy na boki, z ciężarem na tylnej części stóp. Prostuj biodra i kolana.",
+        "Gdy gryf minie kolana, odchyl się i wypchnij biodra w stronę sztangi, ściągając łopatki.",
+        "Odłóż ciężar na podłogę, pochylając się w biodrach i kontrolując go w drodze w dół."
+      ]
+    },
+    {
+      "id": "Trap_Bar_Deadlift",
+      "group": "Legs & glutes",
+      "name_en": "Trap Bar Deadlift",
+      "name_pl": "Martwy ciąg z trap barem",
+      "name_pl_dataset": "Martwy ciąg z drążkiem pułapkowym",
+      "equipment": "trap bar",
+      "equipment_catalog": "other",
+      "level": "beginner",
+      "instructions_en": [
+        "For this exercise load a trap bar, also known as a hex bar, to an appropriate weight resting on the ground. Stand in the center of the apparatus and grasp both handles.",
+        "Lower your hips, look forward with your head and keep your chest up.",
+        "Begin the movement by driving through the heels and extend your hips and knees. Avoid rounding your back at all times.",
+        "At the completion of the movement, lower the weight back to the ground under control."
+      ],
+      "instructions_pl": [
+        "Obciąż trap bar (gryf heksagonalny) leżący na podłodze odpowiednim ciężarem. Stań w środku gryfu i chwyć oba uchwyty.",
+        "Obniż biodra, patrz przed siebie i trzymaj klatkę piersiową uniesioną.",
+        "Rozpocznij ruch, odpychając się piętami i prostując biodra i kolana. Przez cały czas nie zaokrąglaj pleców.",
+        "Na końcu ruchu odłóż ciężar na podłogę pod kontrolą."
+      ]
+    },
+    {
+      "id": "Dumbbell_Step_Ups",
+      "group": "Legs & glutes",
+      "name_en": "Dumbbell Step Ups",
+      "name_pl": "Wejścia na podwyższenie z hantlami",
+      "name_pl_dataset": "Stepy ze sztangielkami",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "intermediate",
+      "instructions_en": [
+        "Stand up straight while holding a dumbbell on each hand (palms facing the side of your legs).",
+        "Place the right foot on the elevated platform. Step on the platform by extending the hip and the knee of your right leg. Use the heel mainly to lift the rest of your body up and place the foot of the left leg on the platform as well. Breathe out as you execute the force required to come up.",
+        "Step down with the left leg by flexing the hip and knee of the right leg as you inhale. Return to the original standing position by placing the right foot of to next to the left foot on the initial position.",
+        "Repeat with the right leg for the recommended amount of repetitions and then perform with the left leg."
+      ],
+      "instructions_pl": [
+        "Stań wyprostowany, z hantlami w obu rękach (dłonie skierowane do boków nóg).",
+        "Postaw prawą stopę na podwyższeniu. Wejdź na nie, prostując biodro i kolano prawej nogi. Unoś ciało głównie pracą pięty, a następnie dostaw lewą stopę. Wykonuj wydech podczas wchodzenia.",
+        "Na wdechu zejdź lewą nogą, uginając biodro i kolano prawej nogi. Wróć do pozycji wyjściowej, stawiając prawą stopę obok lewej.",
+        "Powtórz prawą nogą zalecaną liczbę razy, a następnie wykonaj ćwiczenie lewą nogą."
+      ]
+    },
+    {
+      "id": "Bodyweight_Walking_Lunge",
+      "group": "Legs & glutes",
+      "name_en": "Bodyweight Walking Lunge",
+      "name_pl": "Wykroki w marszu bez obciążenia",
+      "name_pl_dataset": "Wykroki z masą własnego ciała",
+      "equipment": "bodyweight",
+      "equipment_catalog": null,
+      "level": "beginner",
+      "instructions_en": [
+        "Begin standing with your feet shoulder width apart and your hands on your hips.",
+        "Step forward with one leg, flexing the knees to drop your hips. Descend until your rear knee nearly touches the ground. Your posture should remain upright, and your front knee should stay above the front foot.",
+        "Drive through the heel of your lead foot and extend both knees to raise yourself back up.",
+        "Step forward with your rear foot, repeating the lunge on the opposite leg."
+      ],
+      "instructions_pl": [
+        "Stań ze stopami na szerokość bioder i dłońmi na biodrach.",
+        "Zrób krok w przód jedną nogą i ugnij kolana, opuszczając biodra. Schodź, aż tylne kolano prawie dotknie podłogi. Sylwetka pozostaje wyprostowana, a przednie kolano nad przednią stopą.",
+        "Odepchnij się piętą przedniej nogi i wyprostuj oba kolana, aby się unieść.",
+        "Przenieś tylną stopę do przodu i wykonaj wykrok drugą nogą."
+      ]
+    },
+    {
+      "id": "Dumbbell_Rear_Lunge",
+      "group": "Legs & glutes",
+      "name_en": "Dumbbell Rear Lunge",
+      "name_pl": "Wykroki w tył z hantlami",
+      "name_pl_dataset": "Wykrok z hantlami w tył",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "intermediate",
+      "instructions_en": [
+        "Stand with your torso upright holding two dumbbells in your hands by your sides. This will be your starting position.",
+        "Step backward with your right leg around two feet or so from the left foot and lower your upper body down, while keeping the torso upright and maintaining balance. Inhale as you go down. Tip: As in the other exercises, do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. Make sure that you keep your front shin perpendicular to the ground. Keep the torso upright during the lunge; flexible hip flexors are important. A long lunge emphasizes the Gluteus Maximus; a short lunge emphasizes Quadriceps.",
+        "Push up and go back to the starting position as you exhale. Tip: Use the ball of your feet to push in order to accentuate the quadriceps. To focus on the glutes, press with your heels.",
+        "Now repeat with the opposite leg."
+      ],
+      "instructions_pl": [
+        "Stań wyprostowany, trzymając hantle w opuszczonych rękach po bokach ciała. To pozycja wyjściowa.",
+        "Zrób prawą nogą krok w tył na około 60 cm i opuść ciało, utrzymując wyprostowany tułów i równowagę. Podczas opuszczania wykonuj wdech. Przednie kolano nie powinno wychodzić przed palce, a piszczel przedniej nogi powinna pozostać prostopadła do podłoża. Tułów pozostaje wyprostowany, w czym pomaga dobra ruchomość zginaczy bioder. Długi krok mocniej angażuje pośladki, krótki mięśnie czworogłowe.",
+        "Na wydechu wróć do pozycji wyjściowej. Odpychając się przednią częścią stopy, mocniej zaangażujesz mięśnie czworogłowe; piętą, pośladki.",
+        "Powtórz drugą nogą."
+      ]
+    },
+    {
+      "id": "Seated_Leg_Curl",
+      "group": "Legs & glutes",
+      "name_en": "Seated Leg Curl",
+      "name_pl": "Uginanie nóg siedząc na maszynie",
+      "name_pl_dataset": "Uginanie nóg w pozycji siedzącej",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "Adjust the machine lever to fit your height and sit on the machine with your back against the back support pad.",
+        "Place the back of lower leg on top of padded lever (just a few inches under the calves) and secure the lap pad against your thighs, just above the knees. Then grasp the side handles on the machine as you point your toes straight (or you can also use any of the other two stances) and ensure that the legs are fully straight right in front of you. This will be your starting position.",
+        "As you exhale, pull the machine lever as far as possible to the back of your thighs by flexing at the knees. Keep your torso stationary at all times. Hold the contracted position for a second.",
+        "Slowly return to the starting position as you breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Dopasuj ramię maszyny do swojego wzrostu i usiądź, opierając plecy o oparcie.",
+        "Oprzyj tylną część podudzi na wałku, kilka centymetrów poniżej łydek, i dociśnij górny wałek do ud, tuż nad kolanami. Chwyć boczne uchwyty, skieruj stopy prosto i wyprostuj nogi przed sobą. To pozycja wyjściowa.",
+        "Na wydechu ugnij kolana, przyciągając wałek jak najdalej w stronę tylnej części ud. Tułów pozostaje nieruchomy. Utrzymaj skurcz przez sekundę.",
+        "Na wdechu powoli wróć do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Seated_Calf_Raise",
+      "group": "Legs & glutes",
+      "name_en": "Seated Calf Raise",
+      "name_pl": "Wspięcia na palce siedząc na maszynie",
+      "name_pl_dataset": "Unoszenie łydek w pozycji siedzącej",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "Sit on the machine and place your toes on the lower portion of the platform provided with the heels extending off. Choose the toe positioning of your choice (forward, in, or out) as per the beginning of this chapter.",
+        "Place your lower thighs under the lever pad, which will need to be adjusted according to the height of your thighs. Now place your hands on top of the lever pad in order to prevent it from slipping forward.",
+        "Lift the lever slightly by pushing your heels up and release the safety bar. This will be your starting position.",
+        "Slowly lower your heels by bending at the ankles until the calves are fully stretched. Inhale as you perform this movement.",
+        "Raise the heels by extending the ankles as high as possible as you contract the calves and breathe out. Hold the top contraction for a second.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Usiądź na maszynie i oprzyj przednią część stóp na dolnej części podestu, z piętami poza krawędzią. Stopy skieruj prosto, do środka lub na zewnątrz.",
+        "Wsuń dolną część ud pod poduszkę, dopasowując jej wysokość do ud. Oprzyj dłonie na poduszce, aby nie zsuwała się do przodu.",
+        "Unieś lekko poduszkę, wypychając pięty w górę, i zwolnij blokadę zabezpieczającą. To pozycja wyjściowa.",
+        "Na wdechu powoli opuszczaj pięty, aż łydki będą w pełni rozciągnięte.",
+        "Na wydechu unieś pięty jak najwyżej, napinając łydki. Utrzymaj skurcz w górze przez sekundę.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Barbell_Glute_Bridge",
+      "group": "Legs & glutes",
+      "name_en": "Barbell Glute Bridge",
+      "name_pl": "Mostek biodrowy ze sztangą",
+      "name_pl_dataset": "Mostek pośladkowy ze sztangą",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "intermediate",
+      "instructions_en": [
+        "Begin seated on the ground with a loaded barbell over your legs. Using a fat bar or having a pad on the bar can greatly reduce the discomfort caused by this exercise. Roll the bar so that it is directly above your hips, and lay down flat on the floor.",
+        "Begin the movement by driving through with your heels, extending your hips vertically through the bar. Your weight should be supported by your upper back and the heels of your feet.",
+        "Extend as far as possible, then reverse the motion to return to the starting position."
+      ],
+      "instructions_pl": [
+        "Usiądź na podłodze z obciążoną sztangą na nogach. Gruby gryf lub nakładka na gryf znacznie zmniejszą dyskomfort. Przetocz sztangę tak, aby znalazła się dokładnie nad biodrami, i połóż się płasko na podłodze.",
+        "Odpychając się piętami, unieś biodra pionowo w górę razem ze sztangą. Ciężar ciała spoczywa na górnej części pleców i piętach.",
+        "Wyprostuj biodra najbardziej, jak się da, po czym wróć do pozycji wyjściowej."
+      ]
+    },
+    {
+      "id": "Kettlebell_One-Legged_Deadlift",
+      "group": "Legs & glutes",
+      "name_en": "Kettlebell One-Legged Deadlift",
+      "name_pl": "Martwy ciąg na jednej nodze z kettlebellem",
+      "name_pl_dataset": "Martwy ciąg z kettlebell na jednej nodze",
+      "equipment": "kettlebell",
+      "equipment_catalog": "kettlebells",
+      "level": "intermediate",
+      "instructions_en": [
+        "Hold a kettlebell by the handle in one hand. Stand on one leg, on the same side that you hold the kettlebell.",
+        "Keeping that knee slightly bent, perform a stiff legged deadlift by bending at the hip, extending your free leg behind you for balance.",
+        "Continue lowering the kettlebell until you are parallel to the ground, and then return to the upright position."
+      ],
+      "instructions_pl": [
+        "Trzymaj kettlebell za rączkę w jednej ręce. Stań na nodze po tej samej stronie co kettlebell.",
+        "Z lekko ugiętym kolanem nogi podporowej wykonaj martwy ciąg na prostych nogach, pochylając się w biodrze i wyciągając wolną nogę do tyłu dla równowagi.",
+        "Opuszczaj kettlebell, aż tułów będzie równoległy do podłogi, po czym wróć do pozycji wyprostowanej."
+      ]
+    },
+    {
+      "id": "Thigh_Abductor",
+      "group": "Legs & glutes",
+      "name_en": "Thigh Abductor",
+      "name_pl": "Odwodzenie nóg na maszynie",
+      "name_pl_dataset": "Porywacz uda",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "To begin, sit down on the abductor machine and select a weight you are comfortable with. When your legs are positioned properly, grip the handles on each side. Your entire upper body (from the waist up) should be stationary. This is the starting position.",
+        "Slowly press against the machine with your legs to move them away from each other while exhaling.",
+        "Feel the contraction for a second and begin to move your legs back to the starting position while breathing in. Note: Remember to keep your upper body stationary to prevent any injuries from occurring.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Usiądź na maszynie do odwodzenia nóg i wybierz obciążenie, z którym czujesz się pewnie. Gdy nogi są prawidłowo ustawione, chwyć boczne uchwyty. Cała górna część ciała (od pasa w górę) pozostaje nieruchoma. To pozycja wyjściowa.",
+        "Na wydechu powoli rozsuwaj nogi na boki, napierając na poduszki maszyny.",
+        "Poczuj skurcz przez sekundę i na wdechu wróć nogami do pozycji wyjściowej. Górna część ciała pozostaje nieruchoma, co chroni przed kontuzją.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Barbell_Deadlift",
+      "group": "Back",
+      "name_en": "Barbell Deadlift",
+      "name_pl": "Martwy ciąg ze sztangą",
+      "name_pl_dataset": "Martwy ciąg ze sztangą",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "intermediate",
+      "instructions_en": [
+        "Stand in front of a loaded barbell.",
+        "While keeping the back as straight as possible, bend your knees, bend forward and grasp the bar using a medium (shoulder width) overhand grip. This will be the starting position of the exercise. Tip: If it is difficult to hold on to the bar with this grip, alternate your grip or use wrist straps.",
+        "While holding the bar, start the lift by pushing with your legs while simultaneously getting your torso to the upright position as you breathe out. In the upright position, stick your chest out and contract the back by bringing the shoulder blades back. Think of how the soldiers in the military look when they are in standing in attention.",
+        "Go back to the starting position by bending at the knees while simultaneously leaning the torso forward at the waist while keeping the back straight. When the weights on the bar touch the floor you are back at the starting position and ready to perform another repetition.",
+        "Perform the amount of repetitions prescribed in the program."
+      ],
+      "instructions_pl": [
+        "Stań przed obciążoną sztangą.",
+        "Z plecami możliwie prostymi ugnij kolana, pochyl się i chwyć gryf nachwytem na szerokość barków. To pozycja wyjściowa. Jeśli trudno utrzymać gryf tym chwytem, użyj chwytu mieszanego albo pasków.",
+        "Na wydechu rozpocznij ruch, odpychając się nogami i jednocześnie prostując tułów. W pozycji wyprostowanej wypchnij klatkę piersiową do przodu i ściągnij łopatki, jak w postawie na baczność.",
+        "Wróć do pozycji wyjściowej, uginając kolana i jednocześnie pochylając tułów w biodrach, z prostymi plecami. Gdy talerze dotkną podłogi, jesteś gotowy do kolejnego powtórzenia.",
+        "Wykonaj liczbę powtórzeń przewidzianą w planie."
+      ]
+    },
+    {
+      "id": "Pullups",
+      "group": "Back",
+      "name_en": "Pullups",
+      "name_pl": "Podciąganie na drążku nachwytem",
+      "name_pl_dataset": "Podciągnięcia",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "Grab the pull-up bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than your shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.",
+        "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
+        "Pull your torso up until the bar touches your upper chest by drawing the shoulders and the upper arms down and back. Exhale as you perform this portion of the movement. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.",
+        "After a second on the contracted position, start to inhale and slowly lower your torso back to the starting position when your arms are fully extended and the lats are fully stretched.",
+        "Repeat this motion for the prescribed amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Chwyć drążek nachwytem (dłonie skierowane od siebie) na wybraną szerokość: szeroki chwyt to szerzej niż barki, średni to na szerokość barków, wąski to węziej niż barki.",
+        "Wisząc na wyprostowanych rękach, odchyl tułów do tyłu o około 30 stopni, lekko wyginając odcinek lędźwiowy i wypychając klatkę piersiową. To pozycja wyjściowa.",
+        "Na wydechu podciągnij się, aż drążek dotknie górnej części klatki piersiowej, ściągając barki i ramiona w dół i do tyłu. W pełnym skurczu skup się na napięciu mięśni pleców. Tułów pozostaje ustawiony tak samo, pracują tylko ręce, a przedramiona jedynie trzymają drążek.",
+        "Po sekundzie w pozycji skurczu, na wdechu powoli opuść się do pełnego wyprostu rąk i rozciągnięcia mięśni najszerszych grzbietu.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Chin-Up",
+      "group": "Back",
+      "name_en": "Chin-Up",
+      "name_pl": "Podciąganie na drążku podchwytem",
+      "name_pl_dataset": "Podciąganie",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "Grab the pull-up bar with the palms facing your torso and a grip closer than the shoulder width.",
+        "As you have both arms extended in front of you holding the bar at the chosen grip width, keep your torso as straight as possible while creating a curvature on your lower back and sticking your chest out. This is your starting position. Tip: Keeping the torso as straight as possible maximizes biceps stimulation while minimizing back involvement.",
+        "As you breathe out, pull your torso up until your head is around the level of the pull-up bar. Concentrate on using the biceps muscles in order to perform the movement. Keep the elbows close to your body. Tip: The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.",
+        "After a second of squeezing the biceps in the contracted position, slowly lower your torso back to the starting position; when your arms are fully extended. Breathe in as you perform this portion of the movement.",
+        "Repeat this motion for the prescribed amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Chwyć drążek podchwytem (dłonie skierowane do siebie), węziej niż na szerokość barków.",
+        "Wisząc na wyprostowanych rękach, utrzymuj tułów możliwie prosto, lekko wyginając odcinek lędźwiowy i wypychając klatkę piersiową. To pozycja wyjściowa. Prosty tułów mocniej angażuje bicepsy, a mniej plecy.",
+        "Na wydechu podciągnij się, aż głowa znajdzie się mniej więcej na wysokości drążka. Skup się na pracy bicepsów i trzymaj łokcie blisko ciała. Tułów pozostaje ustawiony tak samo, pracują tylko ręce, a przedramiona jedynie trzymają drążek.",
+        "Po sekundzie napięcia bicepsów w pozycji skurczu, na wdechu powoli opuść się do pełnego wyprostu rąk.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Wide-Grip_Lat_Pulldown",
+      "group": "Back",
+      "name_en": "Wide-Grip Lat Pulldown",
+      "name_pl": "Ściąganie drążka wyciągu górnego szerokim chwytem",
+      "name_pl_dataset": "Podciąganie najszerszego pasma z szerokim uchwytem",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner",
+      "instructions_en": [
+        "Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.",
+        "Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.",
+        "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
+        "As you breathe out, bring the bar down until it touches your upper chest by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the bar; therefore do not try to pull down the bar using the forearms.",
+        "After a second at the contracted position squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.",
+        "Repeat this motion for the prescribed amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Usiądź przy wyciągu górnym z zamocowanym szerokim drążkiem. Dopasuj wałki na uda do swojego wzrostu, aby ciężar nie unosił cię z siedziska.",
+        "Chwyć drążek nachwytem (dłonie skierowane od siebie), szerzej niż na szerokość barków.",
+        "Trzymając drążek na wyprostowanych rękach, odchyl tułów do tyłu o około 30 stopni, lekko wyginając odcinek lędźwiowy i wypychając klatkę piersiową. To pozycja wyjściowa.",
+        "Na wydechu ściągnij drążek do górnej części klatki piersiowej, prowadząc barki i ramiona w dół i do tyłu. W pełnym skurczu skup się na napięciu mięśni pleców. Tułów pozostaje nieruchomy, pracują tylko ręce. Nie ciągnij drążka przedramionami, one jedynie go trzymają.",
+        "Po sekundzie w pozycji skurczu ze ściągniętymi łopatkami, na wdechu powoli pozwól drążkowi wrócić do góry, do pełnego wyprostu rąk i rozciągnięcia mięśni najszerszych grzbietu.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Seated_Cable_Rows",
+      "group": "Back",
+      "name_en": "Seated Cable Rows",
+      "name_pl": "Wiosłowanie na wyciągu dolnym siedząc",
+      "name_pl_dataset": "Siedzące rzędy kabli",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner",
+      "instructions_en": [
+        "For this exercise you will need access to a low pulley row machine with a V-bar. Note: The V-bar will enable you to have a neutral grip where the palms of your hands face each other. To get into the starting position, first sit down on the machine and place your feet on the front platform or crossbar provided making sure that your knees are slightly bent and not locked.",
+        "Lean over as you keep the natural alignment of your back and grab the V-bar handles.",
+        "With your arms extended pull back until your torso is at a 90-degree angle from your legs. Your back should be slightly arched and your chest should be sticking out. You should be feeling a nice stretch on your lats as you hold the bar in front of you. This is the starting position of the exercise.",
+        "Keeping the torso stationary, pull the handles back towards your torso while keeping the arms close to it until you touch the abdominals. Breathe out as you perform that movement. At that point you should be squeezing your back muscles hard. Hold that contraction for a second and slowly go back to the original position while breathing in.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Do ćwiczenia potrzebny jest wyciąg dolny z uchwytem V, który pozwala na chwyt neutralny (dłonie skierowane do siebie). Usiądź i oprzyj stopy o podest, z kolanami lekko ugiętymi, nie zablokowanymi.",
+        "Pochyl się, zachowując naturalne ustawienie pleców, i chwyć uchwyt.",
+        "Na wyprostowanych rękach odchyl się do tyłu, aż tułów utworzy z nogami kąt prosty. Plecy są lekko wygięte, a klatka piersiowa wypchnięta. Powinieneś czuć rozciągnięcie mięśni najszerszych grzbietu. To pozycja wyjściowa.",
+        "Z nieruchomym tułowiem, na wydechu przyciągnij uchwyt do brzucha, prowadząc ręce blisko ciała. Mocno napnij mięśnie pleców i utrzymaj skurcz przez sekundę, po czym na wdechu powoli wróć do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Bent_Over_Barbell_Row",
+      "group": "Back",
+      "name_en": "Bent Over Barbell Row",
+      "name_pl": "Wiosłowanie sztangą w opadzie tułowia",
+      "name_pl_dataset": "Wiosłowanie ze sztangą w pochyleniu",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Holding a barbell with a pronated grip (palms facing down), bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Tip: Make sure that you keep the head up. The barbell should hang directly in front of you as your arms hang perpendicular to the floor and your torso. This is your starting position.",
+        "Now, while keeping the torso stationary, breathe out and lift the barbell to you. Keep the elbows close to the body and only use the forearms to hold the weight. At the top contracted position, squeeze the back muscles and hold for a brief pause.",
+        "Then inhale and slowly lower the barbell back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Trzymając sztangę nachwytem (dłonie skierowane w dół), lekko ugnij kolana i pochyl tułów w biodrach, z prostymi plecami, aż będzie niemal równoległy do podłogi. Głowa uniesiona. Sztanga zwisa przed tobą, a ręce są prostopadłe do podłogi. To pozycja wyjściowa.",
+        "Z nieruchomym tułowiem, na wydechu przyciągnij sztangę do siebie. Prowadź łokcie blisko ciała, a przedramiona niech jedynie trzymają ciężar. W górnej pozycji napnij mięśnie pleców i zatrzymaj się na chwilę.",
+        "Na wdechu powoli opuść sztangę do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "One-Arm_Dumbbell_Row",
+      "group": "Back",
+      "name_en": "One-Arm Dumbbell Row",
+      "name_pl": "Wiosłowanie hantlem jednorącz",
+      "name_pl_dataset": "Wiersz z hantlami na jednej ręce",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Choose a flat bench and place a dumbbell on each side of it.",
+        "Place the right leg on top of the end of the bench, bend your torso forward from the waist until your upper body is parallel to the floor, and place your right hand on the other end of the bench for support.",
+        "Use the left hand to pick up the dumbbell on the floor and hold the weight while keeping your lower back straight. The palm of the hand should be facing your torso. This will be your starting position.",
+        "Pull the resistance straight up to the side of your chest, keeping your upper arm close to your side and keeping the torso stationary. Breathe out as you perform this step. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. Also, make sure that the force is performed with the back muscles and not the arms. Finally, the upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the dumbbell; therefore do not try to pull the dumbbell up using the forearms.",
+        "Lower the resistance straight down to the starting position. Breathe in as you perform this step.",
+        "Repeat the movement for the specified amount of repetitions.",
+        "Switch sides and repeat again with the other arm."
+      ],
+      "instructions_pl": [
+        "Przygotuj płaską ławkę i połóż hantle po obu jej stronach.",
+        "Oprzyj prawe kolano na końcu ławki, pochyl tułów w biodrach, aż będzie równoległy do podłogi, i oprzyj prawą dłoń na drugim końcu ławki.",
+        "Lewą ręką podnieś hantel z podłogi i trzymaj go, utrzymując prosty odcinek lędźwiowy. Dłoń skierowana do tułowia. To pozycja wyjściowa.",
+        "Na wydechu przyciągnij hantel pionowo w górę do boku klatki piersiowej, z ramieniem blisko ciała i nieruchomym tułowiem. W pełnym skurczu skup się na napięciu mięśni pleców. Siłę generują plecy, nie ręce. Nie ciągnij hantla przedramieniem, ono jedynie go trzyma.",
+        "Na wdechu opuść hantel pionowo do pozycji wyjściowej.",
+        "Wykonaj zalecaną liczbę powtórzeń.",
+        "Zmień stronę i powtórz drugą ręką."
+      ]
+    },
+    {
+      "id": "Hyperextensions_Back_Extensions",
+      "group": "Back",
+      "name_en": "Hyperextensions (Back Extensions)",
+      "name_pl": "Prostowanie tułowia na ławce rzymskiej",
+      "name_pl_dataset": "Przeprosty (przeprosty pleców)",
+      "equipment": "back-extension bench",
+      "equipment_catalog": "other",
+      "level": "beginner",
+      "instructions_en": [
+        "Lie face down on a hyperextension bench, tucking your ankles securely under the footpads.",
+        "Adjust the upper pad if possible so your upper thighs lie flat across the wide pad, leaving enough room for you to bend at the waist without any restriction.",
+        "With your body straight, cross your arms in front of you (my preference) or behind your head. This will be your starting position. Tip: You can also hold a weight plate for extra resistance in front of you under your crossed arms.",
+        "Start bending forward slowly at the waist as far as you can while keeping your back flat. Inhale as you perform this movement. Keep moving forward until you feel a nice stretch on the hamstrings and you can no longer keep going without a rounding of the back. Tip: Never round the back as you perform this exercise. Also, some people can go farther than others. The key thing is that you go as far as your body allows you to without rounding the back.",
+        "Slowly raise your torso back to the initial position as you inhale. Tip: Avoid the temptation to arch your back past a straight line. Also, do not swing the torso at any time in order to protect the back from injury.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Połóż się przodem na ławce rzymskiej, mocno zaczepiając kostki pod wałkami.",
+        "Jeśli to możliwe, ustaw górną poduszkę tak, aby górna część ud leżała na niej płasko, a w biodrach był swobodny zakres ruchu.",
+        "Z wyprostowanym ciałem skrzyżuj ręce na klatce piersiowej albo spleć je za głową. To pozycja wyjściowa. Dla większego oporu możesz trzymać talerz pod skrzyżowanymi rękami.",
+        "Na wdechu powoli pochylaj się w biodrach, z płaskimi plecami, aż poczujesz rozciągnięcie tylnej części ud i nie dasz rady zejść niżej bez zaokrąglenia pleców. Nigdy nie zaokrąglaj pleców. Zakres ruchu jest różny u różnych osób: schodź tylko tak nisko, jak pozwala ci ciało z prostymi plecami.",
+        "Na wydechu powoli unieś tułów do pozycji wyjściowej. Nie przeprostowuj pleców poza linię prostą i nie wykonuj ruchu z zamachu, aby nie narazić pleców na kontuzję.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Inverted_Row",
+      "group": "Back",
+      "name_en": "Inverted Row",
+      "name_pl": "Wiosłowanie w zwisie pod drążkiem (australijskie podciąganie)",
+      "name_pl_dataset": "Odwrócony rząd",
+      "equipment": "bar or Smith machine",
+      "equipment_catalog": null,
+      "level": "beginner",
+      "instructions_en": [
+        "Position a bar in a rack to about waist height. You can also use a smith machine.",
+        "Take a wider than shoulder width grip on the bar and position yourself hanging underneath the bar. Your body should be straight with your heels on the ground with your arms fully extended. This will be your starting position.",
+        "Begin by flexing the elbow, pulling your chest towards the bar. Retract your shoulder blades as you perform the movement.",
+        "Pause at the top of the motion, and return yourself to the start position.",
+        "Repeat for the desired number of repetitions."
+      ],
+      "instructions_pl": [
+        "Ustaw gryf w stojakach mniej więcej na wysokości pasa. Możesz też użyć suwnicy Smitha.",
+        "Chwyć gryf szerzej niż na szerokość barków i zawiśnij pod nim. Ciało jest wyprostowane, pięty na podłodze, a ręce w pełni wyprostowane. To pozycja wyjściowa.",
+        "Ugnij łokcie i przyciągnij klatkę piersiową do gryfu, ściągając łopatki.",
+        "Zatrzymaj się na chwilę w górze i wróć do pozycji wyjściowej.",
+        "Powtórz wybraną liczbę razy."
+      ]
+    },
+    {
+      "id": "T-Bar_Row_with_Handle",
+      "group": "Back",
+      "name_en": "T-Bar Row with Handle",
+      "name_pl": "Wiosłowanie T-sztangą z uchwytem",
+      "name_pl_dataset": "Wiersz T-Bar z uchwytem",
+      "equipment": "barbell (landmine) and row handle",
+      "equipment_catalog": "barbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Position a bar into a landmine or in a corner to keep it from moving. Load an appropriate weight onto your end.",
+        "Stand over the bar, and position a Double D row handle around the bar next to the collar. Using your hips and legs, rise to a standing position.",
+        "Assume a wide stance with your hips back and your chest up. Your arms should be extended. This will be your starting position.",
+        "Pull the weight to your upper abdomen by retracting the shoulder blades and flexing the elbows. Do not jerk the weight or cheat during the movement.",
+        "After a brief pause, return to the starting position."
+      ],
+      "instructions_pl": [
+        "Umieść koniec gryfu w uchwycie landmine albo w rogu, aby się nie przesuwał. Obciąż drugi koniec odpowiednim ciężarem.",
+        "Stań nad gryfem i załóż uchwyt do wiosłowania (typu V) na gryf tuż przy zacisku. Wstań, pracując biodrami i nogami.",
+        "Ustaw się w szerokim rozkroku, z biodrami cofniętymi i klatką piersiową uniesioną. Ręce są wyprostowane. To pozycja wyjściowa.",
+        "Przyciągnij ciężar do górnej części brzucha, ściągając łopatki i uginając łokcie. Nie szarp ciężaru i nie pomagaj sobie zamachem.",
+        "Po krótkiej pauzie wróć do pozycji wyjściowej."
+      ]
+    },
+    {
+      "id": "Straight-Arm_Pulldown",
+      "group": "Back",
+      "name_en": "Straight-Arm Pulldown",
+      "name_pl": "Ściąganie drążka wyciągu prostymi rękami",
+      "name_pl_dataset": "Podciąganie prostych ramion",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner",
+      "instructions_en": [
+        "You will start by grabbing the wide bar from the top pulley of a pulldown machine and using a wider than shoulder-width pronated (palms down) grip. Step backwards two feet or so.",
+        "Bend your torso forward at the waist by around 30-degrees with your arms fully extended in front of you and a slight bend at the elbows. If your arms are not fully extended then you need to step a bit more backwards until they are. Once your arms are fully extended and your torso is slightly bent at the waist, tighten the lats and then you are ready to begin.",
+        "While keeping the arms straight, pull the bar down by contracting the lats until your hands are next to the side of the thighs. Breathe out as you perform this step.",
+        "While keeping the arms straight, go back to the starting position while breathing in.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Chwyć szeroki drążek wyciągu górnego nachwytem (dłonie skierowane w dół), szerzej niż na szerokość barków. Cofnij się o około 60 cm.",
+        "Pochyl tułów w biodrach o około 30 stopni, z rękami wyprostowanymi przed sobą i lekko ugiętymi łokciami. Jeśli ręce nie są w pełni wyprostowane, cofnij się jeszcze trochę. Napnij mięśnie najszersze grzbietu i jesteś gotowy do ruchu.",
+        "Z prostymi rękami, na wydechu ściągnij drążek w dół pracą mięśni najszerszych grzbietu, aż dłonie znajdą się przy bokach ud.",
+        "Z prostymi rękami, na wdechu wróć do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Close-Grip_Front_Lat_Pulldown",
+      "group": "Back",
+      "name_en": "Close-Grip Front Lat Pulldown",
+      "name_pl": "Ściąganie drążka wyciągu górnego wąskim chwytem",
+      "name_pl_dataset": "Close-Grip Front Lat Pulldown",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner",
+      "instructions_en": [
+        "Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.",
+        "Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than your shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.",
+        "As you have both arms extended in front of you - while holding the bar at the chosen grip width - bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
+        "As you breathe out, bring the bar down until it touches your upper chest by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary (only the arms should move). The forearms should do no other work except for holding the bar; therefore do not try to pull the bar down using the forearms.",
+        "After a second in the contracted position, while squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.",
+        "6. Repeat this motion for the prescribed amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Usiądź przy wyciągu górnym z zamocowanym drążkiem. Dopasuj wałki na uda do swojego wzrostu, aby ciężar nie unosił cię z siedziska.",
+        "Chwyć drążek nachwytem (dłonie skierowane od siebie), węziej niż na szerokość barków.",
+        "Trzymając drążek na wyprostowanych rękach, odchyl tułów do tyłu o około 30 stopni, lekko wyginając odcinek lędźwiowy i wypychając klatkę piersiową. To pozycja wyjściowa.",
+        "Na wydechu ściągnij drążek do górnej części klatki piersiowej, prowadząc barki i ramiona w dół i do tyłu. W pełnym skurczu skup się na napięciu mięśni pleców. Tułów pozostaje nieruchomy, pracują tylko ręce. Nie ciągnij drążka przedramionami, one jedynie go trzymają.",
+        "Po sekundzie w pozycji skurczu ze ściągniętymi łopatkami, na wdechu powoli pozwól drążkowi wrócić do góry, do pełnego wyprostu rąk i rozciągnięcia mięśni najszerszych grzbietu.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Rack_Pulls",
+      "group": "Back",
+      "name_en": "Rack Pulls",
+      "name_pl": "Martwy ciąg z podpórek (rack pull)",
+      "name_pl_dataset": "Wyciągi do stojaków",
+      "equipment": "barbell and power rack",
+      "equipment_catalog": "barbell",
+      "level": "intermediate",
+      "instructions_en": [
+        "Set up in a power rack with the bar on the pins. The pins should be set to the desired point; just below the knees, just above, or in the mid thigh position. Position yourself against the bar in proper deadlifting position. Your feet should be under your hips, your grip shoulder width, back arched, and hips back to engage the hamstrings. Since the weight is typically heavy, you may use a mixed grip, a hook grip, or use straps to aid in holding the weight.",
+        "With your head looking forward, extend through the hips and knees, pulling the weight up and back until lockout. Be sure to pull your shoulders back as you complete the movement.",
+        "Return the weight to the pins and repeat."
+      ],
+      "instructions_pl": [
+        "Ustaw sztangę na podpórkach w klatce na wybranej wysokości: tuż pod kolanami, tuż nad nimi albo w połowie ud. Ustaw się przy gryfie jak do martwego ciągu: stopy pod biodrami, chwyt na szerokość barków, plecy lekko wygięte, biodra cofnięte, aby zaangażować tylną część ud. Ciężar jest zwykle duży, więc możesz użyć chwytu mieszanego, hakowego albo pasków.",
+        "Patrząc przed siebie, wyprostuj biodra i kolana, unosząc ciężar w górę i do tyłu do pełnego wyprostu. Na końcu ruchu ściągnij barki do tyłu.",
+        "Odłóż ciężar na podpórki i powtórz."
+      ]
+    },
+    {
+      "id": "Band_Assisted_Pull-Up",
+      "group": "Back",
+      "name_en": "Band Assisted Pull-Up",
+      "name_pl": "Podciąganie na drążku z gumą",
+      "name_pl_dataset": "Podciąganie wspomagane taśmą",
+      "equipment": "pull-up bar and resistance band",
+      "equipment_catalog": "other",
+      "level": "beginner",
+      "instructions_en": [
+        "Choke the band around the center of the pullup bar. You can use different bands to provide varying levels of assistance.",
+        "Pull the end of the band down, and place one bent knee into the loop, ensuring it won't slip out. Take a medium to wide grip on the bar. This will be your starting position.",
+        "Pull yourself upward by contracting the lats as you flex the elbow. The elbow should be driven to your side. Pull to the front, attempting to get your chin over the bar. Avoid swinging or jerking movements.",
+        "After a brief pause, return to the starting position."
+      ],
+      "instructions_pl": [
+        "Zaczep gumę na środku drążka, przeciągając ją przez własną pętlę. Gumy o różnej sile dają różny stopień wsparcia.",
+        "Pociągnij dolny koniec gumy w dół i wsuń w pętlę ugięte kolano, tak aby nie mogło się wysunąć. Chwyć drążek średnim lub szerokim chwytem. To pozycja wyjściowa.",
+        "Podciągnij się, napinając mięśnie najszersze grzbietu i uginając łokcie. Prowadź łokcie w dół, do boków ciała. Podciągaj się przodem, starając się wyprowadzić brodę nad drążek. Unikaj bujania i szarpania.",
+        "Po krótkiej pauzie wróć do pozycji wyjściowej."
+      ]
+    },
+    {
+      "id": "Barbell_Shrug",
+      "group": "Back",
+      "name_en": "Barbell Shrug",
+      "name_pl": "Szrugsy ze sztangą",
+      "name_pl_dataset": "Wzruszenie ramionami ze sztangą",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Stand up straight with your feet at shoulder width as you hold a barbell with both hands in front of you using a pronated grip (palms facing the thighs). Tip: Your hands should be a little wider than shoulder width apart. You can use wrist wraps for this exercise for a better grip. This will be your starting position.",
+        "Raise your shoulders up as far as you can go as you breathe out and hold the contraction for a second. Tip: Refrain from trying to lift the barbell by using your biceps.",
+        "Slowly return to the starting position as you breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Stań wyprostowany, ze stopami na szerokość barków, trzymając sztangę obiema rękami przed sobą nachwytem (dłonie skierowane do ud). Dłonie są nieco szerzej niż barki. Paski na nadgarstki poprawią chwyt. To pozycja wyjściowa.",
+        "Na wydechu unieś barki najwyżej, jak się da, i utrzymaj skurcz przez sekundę. Nie unoś sztangi pracą bicepsów.",
+        "Na wdechu powoli wróć do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Barbell_Bench_Press_-_Medium_Grip",
+      "group": "Chest",
+      "name_en": "Barbell Bench Press - Medium Grip",
+      "name_pl": "Wyciskanie sztangi na ławce płaskiej – średni chwyt",
+      "name_pl_dataset": "Wyciskanie sztangi na ławce – średni chwyt",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Lie back on a flat bench. Using a medium width grip (a grip that creates a 90-degree angle in the middle of the movement between the forearms and the upper arms), lift the bar from the rack and hold it straight over you with your arms locked. This will be your starting position.",
+        "From the starting position, breathe in and begin coming down slowly until the bar touches your middle chest.",
+        "After a brief pause, push the bar back to the starting position as you breathe out. Focus on pushing the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position at the top of the motion, hold for a second and then start coming down slowly again. Tip: Ideally, lowering the weight should take about twice as long as raising it.",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "When you are done, place the bar back in the rack."
+      ],
+      "instructions_pl": [
+        "Połóż się na płaskiej ławce. Chwyć sztangę średnim chwytem (takim, przy którym w połowie ruchu przedramię i ramię tworzą kąt prosty), zdejmij ją ze stojaków i trzymaj nad sobą na wyprostowanych rękach. To pozycja wyjściowa.",
+        "Na wdechu powoli opuszczaj sztangę, aż dotknie środkowej części klatki piersiowej.",
+        "Po krótkiej pauzie, na wydechu wyciśnij sztangę do pozycji wyjściowej, skupiając się na pracy mięśni klatki piersiowej. W górnej pozycji wyprostuj ręce i napnij klatkę piersiową, zatrzymaj się na sekundę i ponownie powoli opuszczaj sztangę. Opuszczanie powinno trwać mniej więcej dwa razy dłużej niż wyciskanie.",
+        "Powtórz zalecaną liczbę razy.",
+        "Po zakończeniu odłóż sztangę na stojaki."
+      ]
+    },
+    {
+      "id": "Dumbbell_Bench_Press",
+      "group": "Chest",
+      "name_en": "Dumbbell Bench Press",
+      "name_pl": "Wyciskanie hantli na ławce płaskiej",
+      "name_pl_dataset": "Wyciskanie sztangi na ławce",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Lie down on a flat bench with a dumbbell in each hand resting on top of your thighs. The palms of your hands will be facing each other.",
+        "Then, using your thighs to help raise the dumbbells up, lift the dumbbells one at a time so that you can hold them in front of you at shoulder width.",
+        "Once at shoulder width, rotate your wrists forward so that the palms of your hands are facing away from you. The dumbbells should be just to the sides of your chest, with your upper arm and forearm creating a 90 degree angle. Be sure to maintain full control of the dumbbells at all times. This will be your starting position.",
+        "Then, as you breathe out, use your chest to push the dumbbells up. Lock your arms at the top of the lift and squeeze your chest, hold for a second and then begin coming down slowly. Tip: Ideally, lowering the weight should take about twice as long as raising it.",
+        "Repeat the movement for the prescribed amount of repetitions of your training program."
+      ],
+      "instructions_pl": [
+        "Połóż się na płaskiej ławce z hantlami opartymi na udach. Dłonie są skierowane do siebie.",
+        "Pomagając sobie udami, unieś hantle po jednym i trzymaj je przed sobą na szerokość barków.",
+        "Obróć nadgarstki tak, aby dłonie były skierowane w stronę nóg. Hantle znajdują się tuż przy bokach klatki piersiowej, a ramię i przedramię tworzą kąt prosty. Przez cały czas w pełni kontroluj hantle. To pozycja wyjściowa.",
+        "Na wydechu wyciśnij hantle w górę pracą klatki piersiowej. W górnej pozycji wyprostuj ręce, napnij klatkę piersiową, zatrzymaj się na sekundę i zacznij powoli opuszczać hantle. Opuszczanie powinno trwać mniej więcej dwa razy dłużej niż wyciskanie.",
+        "Powtórz liczbę powtórzeń przewidzianą w planie treningowym."
+      ]
+    },
+    {
+      "id": "Incline_Dumbbell_Press",
+      "group": "Chest",
+      "name_en": "Incline Dumbbell Press",
+      "name_pl": "Wyciskanie hantli na ławce skośnej",
+      "name_pl_dataset": "Wyciskanie hantli w pozycji pochylonej",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Lie back on an incline bench with a dumbbell in each hand atop your thighs. The palms of your hands will be facing each other.",
+        "Then, using your thighs to help push the dumbbells up, lift the dumbbells one at a time so that you can hold them at shoulder width.",
+        "Once you have the dumbbells raised to shoulder width, rotate your wrists forward so that the palms of your hands are facing away from you. This will be your starting position.",
+        "Be sure to keep full control of the dumbbells at all times. Then breathe out and push the dumbbells up with your chest.",
+        "Lock your arms at the top, hold for a second, and then start slowly lowering the weight. Tip Ideally, lowering the weights should take about twice as long as raising them.",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "When you are done, place the dumbbells back on your thighs and then on the floor. This is the safest manner to release the dumbbells."
+      ],
+      "instructions_pl": [
+        "Połóż się na ławce skośnej z hantlami opartymi na udach. Dłonie są skierowane do siebie.",
+        "Pomagając sobie udami, unieś hantle po jednym i trzymaj je na szerokość barków.",
+        "Obróć nadgarstki tak, aby dłonie były skierowane w stronę nóg. To pozycja wyjściowa.",
+        "Przez cały czas w pełni kontroluj hantle. Na wydechu wyciśnij je w górę pracą klatki piersiowej.",
+        "W górnej pozycji wyprostuj ręce, zatrzymaj się na sekundę i zacznij powoli opuszczać hantle. Opuszczanie powinno trwać mniej więcej dwa razy dłużej niż wyciskanie.",
+        "Powtórz zalecaną liczbę razy.",
+        "Po zakończeniu odłóż hantle na uda, a dopiero potem na podłogę. To najbezpieczniejszy sposób ich odłożenia."
+      ]
+    },
+    {
+      "id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+      "group": "Chest",
+      "name_en": "Barbell Incline Bench Press - Medium Grip",
+      "name_pl": "Wyciskanie sztangi na ławce skośnej – średni chwyt",
+      "name_pl_dataset": "Wyciskanie sztangi na ławce skośnej – średni chwyt",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Lie back on an incline bench. Using a medium-width grip (a grip that creates a 90-degree angle in the middle of the movement between the forearms and the upper arms), lift the bar from the rack and hold it straight over you with your arms locked. This will be your starting position.",
+        "As you breathe in, come down slowly until you feel the bar on you upper chest.",
+        "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms in the contracted position, squeeze your chest, hold for a second and then start coming down slowly again. Tip: it should take at least twice as long to go down than to come up.",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "When you are done, place the bar back in the rack."
+      ],
+      "instructions_pl": [
+        "Połóż się na ławce skośnej. Chwyć sztangę średnim chwytem (takim, przy którym w połowie ruchu przedramię i ramię tworzą kąt prosty), zdejmij ją ze stojaków i trzymaj nad sobą na wyprostowanych rękach. To pozycja wyjściowa.",
+        "Na wdechu powoli opuszczaj sztangę, aż poczujesz ją na górnej części klatki piersiowej.",
+        "Po sekundzie pauzy, na wydechu wyciśnij sztangę do pozycji wyjściowej pracą mięśni klatki piersiowej. W górnej pozycji wyprostuj ręce, napnij klatkę piersiową, zatrzymaj się na sekundę i ponownie powoli opuszczaj sztangę. Opuszczanie powinno trwać co najmniej dwa razy dłużej niż wyciskanie.",
+        "Powtórz zalecaną liczbę razy.",
+        "Po zakończeniu odłóż sztangę na stojaki."
+      ]
+    },
+    {
+      "id": "Pushups",
+      "group": "Chest",
+      "name_en": "Pushups",
+      "name_pl": "Pompki",
+      "name_pl_dataset": "Pompki",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "Lie on the floor face down and place your hands about 36 inches apart while holding your torso up at arms length.",
+        "Next, lower yourself downward until your chest almost touches the floor as you inhale.",
+        "Now breathe out and press your upper body back up to the starting position while squeezing your chest.",
+        "After a brief pause at the top contracted position, you can begin to lower yourself downward again for as many repetitions as needed."
+      ],
+      "instructions_pl": [
+        "Połóż się przodem na podłodze, oprzyj dłonie nieco szerzej niż na szerokość barków i unieś tułów na wyprostowanych rękach.",
+        "Na wdechu opuszczaj ciało, aż klatka piersiowa prawie dotknie podłogi.",
+        "Na wydechu wypchnij tułów z powrotem do pozycji wyjściowej, napinając mięśnie klatki piersiowej.",
+        "Po krótkiej pauzie w górnej pozycji ponownie opuść ciało. Powtórz tyle razy, ile potrzeba."
+      ]
+    },
+    {
+      "id": "Dips_-_Chest_Version",
+      "group": "Chest",
+      "name_en": "Dips - Chest Version",
+      "name_pl": "Pompki na poręczach – wersja na klatkę",
+      "name_pl_dataset": "Dipy - wersja na klatkę piersiową",
+      "equipment": "parallel bars",
+      "equipment_catalog": "other",
+      "level": "intermediate",
+      "instructions_en": [
+        "For this exercise you will need access to parallel bars. To get yourself into the starting position, hold your body at arms length (arms locked) above the bars.",
+        "While breathing in, lower yourself slowly with your torso leaning forward around 30 degrees or so and your elbows flared out slightly until you feel a slight stretch in the chest.",
+        "Once you feel the stretch, use your chest to bring your body back to the starting position as you breathe out. Tip: Remember to squeeze the chest at the top of the movement for a second.",
+        "Repeat the movement for the prescribed amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Do ćwiczenia potrzebne są poręcze. Aby przyjąć pozycję wyjściową, unieś ciało nad poręczami na wyprostowanych rękach.",
+        "Na wdechu powoli opuszczaj ciało, z tułowiem pochylonym do przodu o około 30 stopni i łokciami lekko odchylonymi na zewnątrz, aż poczujesz lekkie rozciągnięcie klatki piersiowej.",
+        "Gdy poczujesz rozciągnięcie, na wydechu wróć do pozycji wyjściowej pracą mięśni klatki piersiowej. W górnej pozycji napnij klatkę piersiową na sekundę.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Dumbbell_Flyes",
+      "group": "Chest",
+      "name_en": "Dumbbell Flyes",
+      "name_pl": "Rozpiętki z hantlami",
+      "name_pl_dataset": "Hantle latają",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Lie down on a flat bench with a dumbbell on each hand resting on top of your thighs. The palms of your hand will be facing each other.",
+        "Then using your thighs to help raise the dumbbells, lift the dumbbells one at a time so you can hold them in front of you at shoulder width with the palms of your hands facing each other. Raise the dumbbells up like you're pressing them, but stop and hold just before you lock out. This will be your starting position.",
+        "With a slight bend on your elbows in order to prevent stress at the biceps tendon, lower your arms out at both sides in a wide arc until you feel a stretch on your chest. Breathe in as you perform this portion of the movement. Tip: Keep in mind that throughout the movement, the arms should remain stationary; the movement should only occur at the shoulder joint.",
+        "Return your arms back to the starting position as you squeeze your chest muscles and breathe out. Tip: Make sure to use the same arc of motion used to lower the weights.",
+        "Hold for a second at the contracted position and repeat the movement for the prescribed amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Połóż się na płaskiej ławce z hantlami opartymi na udach. Dłonie są skierowane do siebie.",
+        "Pomagając sobie udami, unieś hantle po jednym i trzymaj je nad sobą na szerokość barków, dłońmi do siebie. Unieś je jak przy wyciskaniu, ale zatrzymaj się tuż przed pełnym wyprostem rąk. To pozycja wyjściowa.",
+        "Z lekko ugiętymi łokciami, które chronią ścięgno bicepsa, na wdechu opuszczaj ręce na boki szerokim łukiem, aż poczujesz rozciągnięcie klatki piersiowej. Kąt w łokciach się nie zmienia, ruch zachodzi tylko w stawach barkowych.",
+        "Na wydechu wróć rękami do pozycji wyjściowej tym samym łukiem, napinając mięśnie klatki piersiowej.",
+        "Zatrzymaj się na sekundę w pozycji skurczu i powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Decline_Barbell_Bench_Press",
+      "group": "Chest",
+      "name_en": "Decline Barbell Bench Press",
+      "name_pl": "Wyciskanie sztangi na ławce skośnej głową w dół",
+      "name_pl_dataset": "Odrzuć wyciskanie sztangi na ławce",
+      "equipment": "barbell and decline bench",
+      "equipment_catalog": "barbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Secure your legs at the end of the decline bench and slowly lay down on the bench.",
+        "Using a medium width grip (a grip that creates a 90-degree angle in the middle of the movement between the forearms and the upper arms), lift the bar from the rack and hold it straight over you with your arms locked. The arms should be perpendicular to the floor. This will be your starting position. Tip: In order to protect your rotator cuff, it is best if you have a spotter help you lift the barbell off the rack.",
+        "As you breathe in, come down slowly until you feel the bar on your lower chest.",
+        "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up).",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "When you are done, place the bar back in the rack."
+      ],
+      "instructions_pl": [
+        "Zablokuj nogi na końcu ławki skośnej (ujemnej) i powoli połóż się na niej.",
+        "Chwyć sztangę średnim chwytem (takim, przy którym w połowie ruchu przedramię i ramię tworzą kąt prosty), zdejmij ją ze stojaków i trzymaj nad sobą na wyprostowanych rękach, prostopadle do podłogi. To pozycja wyjściowa. Aby chronić stożek rotatorów, najlepiej, gdy partner pomoże zdjąć sztangę ze stojaków.",
+        "Na wdechu powoli opuszczaj sztangę, aż poczujesz ją na dolnej części klatki piersiowej.",
+        "Po sekundzie pauzy, na wydechu wyciśnij sztangę do pozycji wyjściowej pracą mięśni klatki piersiowej. W górnej pozycji wyprostuj ręce, napnij klatkę piersiową, zatrzymaj się na sekundę i ponownie powoli opuszczaj sztangę. Opuszczanie powinno trwać co najmniej dwa razy dłużej niż wyciskanie.",
+        "Powtórz zalecaną liczbę razy.",
+        "Po zakończeniu odłóż sztangę na stojaki."
+      ]
+    },
+    {
+      "id": "Cable_Crossover",
+      "group": "Chest",
+      "name_en": "Cable Crossover",
+      "name_pl": "Krzyżowanie linek wyciągu (rozpiętki na bramie)",
+      "name_pl_dataset": "Krzyżowanie kabli",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner",
+      "instructions_en": [
+        "To get yourself into the starting position, place the pulleys on a high position (above your head), select the resistance to be used and hold the pulleys in each hand.",
+        "Step forward in front of an imaginary straight line between both pulleys while pulling your arms together in front of you. Your torso should have a small forward bend from the waist. This will be your starting position.",
+        "With a slight bend on your elbows in order to prevent stress at the biceps tendon, extend your arms to the side (straight out at both sides) in a wide arc until you feel a stretch on your chest. Breathe in as you perform this portion of the movement. Tip: Keep in mind that throughout the movement, the arms and torso should remain stationary; the movement should only occur at the shoulder joint.",
+        "Return your arms back to the starting position as you breathe out. Make sure to use the same arc of motion used to lower the weights.",
+        "Hold for a second at the starting position and repeat the movement for the prescribed amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Ustaw bloczki wysoko (nad głową), wybierz obciążenie i chwyć uchwyty w obie ręce.",
+        "Zrób krok w przód przed wyobrażoną linię łączącą oba bloczki i zbliż ręce do siebie przed sobą. Tułów jest lekko pochylony w biodrach. To pozycja wyjściowa.",
+        "Z lekko ugiętymi łokciami, które chronią ścięgno bicepsa, na wdechu rozkładaj ręce na boki szerokim łukiem, aż poczujesz rozciągnięcie klatki piersiowej. Ręce i tułów nie zmieniają ułożenia, ruch zachodzi tylko w stawach barkowych.",
+        "Na wydechu wróć rękami do pozycji wyjściowej tym samym łukiem.",
+        "Zatrzymaj się na sekundę w pozycji wyjściowej i powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Butterfly",
+      "group": "Chest",
+      "name_en": "Butterfly",
+      "name_pl": "Rozpiętki na maszynie (butterfly)",
+      "name_pl_dataset": "Motyl",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "Sit on the machine with your back flat on the pad.",
+        "Take hold of the handles. Tip: Your upper arms should be positioned parallel to the floor; adjust the machine accordingly. This will be your starting position.",
+        "Push the handles together slowly as you squeeze your chest in the middle. Breathe out during this part of the motion and hold the contraction for a second.",
+        "Return back to the starting position slowly as you inhale until your chest muscles are fully stretched.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Usiądź na maszynie, opierając plecy płasko o oparcie.",
+        "Chwyć uchwyty. Ramiona powinny być równoległe do podłogi, więc w razie potrzeby dopasuj maszynę. To pozycja wyjściowa.",
+        "Na wydechu powoli zbliż uchwyty do siebie, napinając klatkę piersiową, i utrzymaj skurcz przez sekundę.",
+        "Na wdechu powoli wróć do pozycji wyjściowej, aż mięśnie klatki piersiowej będą w pełni rozciągnięte.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Incline_Dumbbell_Flyes",
+      "group": "Chest",
+      "name_en": "Incline Dumbbell Flyes",
+      "name_pl": "Rozpiętki z hantlami na ławce skośnej",
+      "name_pl_dataset": "Unoszenie hantli nachylonych",
+      "equipment": "dumbbell and incline bench",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Hold a dumbbell on each hand and lie on an incline bench that is set to an incline angle of no more than 30 degrees.",
+        "Extend your arms above you with a slight bend at the elbows.",
+        "Now rotate the wrists so that the palms of your hands are facing you. Tip: The pinky fingers should be next to each other. This will be your starting position.",
+        "As you breathe in, start to slowly lower the arms to the side while keeping the arms extended and while rotating the wrists until the palms of the hand are facing each other. Tip: At the end of the movement the arms will be by your side with the palms facing the ceiling.",
+        "As you exhale start to bring the dumbbells back up to the starting position by reversing the motion and rotating the hands so that the pinky fingers are next to each other again. Tip: Keep in mind that the movement will only happen at the shoulder joint and at the wrist. There is no motion that happens at the elbow joint.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Weź hantle w obie ręce i połóż się na ławce skośnej ustawionej pod kątem nie większym niż 30 stopni.",
+        "Wyprostuj ręce nad sobą, z lekko ugiętymi łokciami.",
+        "Obróć nadgarstki tak, aby dłonie były skierowane do ciebie, a małe palce znalazły się obok siebie. To pozycja wyjściowa.",
+        "Na wdechu powoli opuszczaj ręce na boki, nie zmieniając kąta w łokciach i obracając nadgarstki, aż dłonie będą skierowane do siebie. Na końcu ruchu ręce są po bokach ciała, z dłońmi skierowanymi do sufitu.",
+        "Na wydechu unieś hantle do pozycji wyjściowej tym samym ruchem, obracając dłonie, aż małe palce znów znajdą się obok siebie. Ruch zachodzi tylko w stawach barkowych i nadgarstkach, łokcie się nie uginają.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Machine_Bench_Press",
+      "group": "Chest",
+      "name_en": "Machine Bench Press",
+      "name_pl": "Wyciskanie na maszynie siedząc",
+      "name_pl_dataset": "Wyciskanie na ławce maszynowej",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "Sit down on the Chest Press Machine and select the weight.",
+        "Step on the lever provided by the machine since it will help you to bring the handles forward so that you can grab the handles and fully extend the arms.",
+        "Grab the handles with a palms-down grip and lift your elbows so that your upper arms are parallel to the floor to the sides of your torso. Tip: Your forearms will be pointing forward since you are grabbing the handles. Once you bring the handles forward and extend the arms you will be at the starting position.",
+        "Now bring the handles back towards you as you breathe in.",
+        "Push the handles away from you as you flex your pecs and you breathe out. Hold the contraction for a second before going back to the starting position.",
+        "Repeat for the recommended amount of reps.",
+        "When finished step on the lever again and slowly get the handles back to their original place."
+      ],
+      "instructions_pl": [
+        "Usiądź na maszynie do wyciskania i wybierz obciążenie.",
+        "Naciśnij stopą dźwignię maszyny, która wysuwa uchwyty do przodu, tak abyś mógł je chwycić z wyprostowanymi rękami.",
+        "Chwyć uchwyty nachwytem i unieś łokcie, tak aby ramiona były równoległe do podłogi, po bokach tułowia. Przedramiona są skierowane do przodu. Gdy wysuniesz uchwyty i wyprostujesz ręce, jesteś w pozycji wyjściowej.",
+        "Na wdechu prowadź uchwyty w swoją stronę.",
+        "Na wydechu wypchnij uchwyty od siebie, napinając mięśnie klatki piersiowej. Utrzymaj skurcz przez sekundę i wróć do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy.",
+        "Po zakończeniu ponownie naciśnij dźwignię i powoli odprowadź uchwyty na miejsce."
+      ]
+    },
+    {
+      "id": "Incline_Push-Up",
+      "group": "Chest",
+      "name_en": "Incline Push-Up",
+      "name_pl": "Pompki z rękami na podwyższeniu",
+      "name_pl_dataset": "Pompki w pozycji pochylonej",
+      "equipment": "bodyweight (bench or box)",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "Stand facing bench or sturdy elevated platform. Place hands on edge of bench or platform, slightly wider than shoulder width.",
+        "Position forefoot back from bench or platform with arms and body straight. Arms should be perpendicular to body. Keeping body straight, lower chest to edge of box or platform by bending arms.",
+        "Push body up until arms are extended. Repeat."
+      ],
+      "instructions_pl": [
+        "Stań przodem do ławki lub stabilnego podwyższenia. Oprzyj dłonie na jego krawędzi, nieco szerzej niż na szerokość barków.",
+        "Odsuń stopy do tyłu, tak aby ręce i ciało były wyprostowane, a ręce prostopadłe do tułowia. Z prostym ciałem opuść klatkę piersiową do krawędzi podwyższenia, uginając ręce.",
+        "Wypchnij ciało w górę do wyprostu rąk. Powtórz."
+      ]
+    },
+    {
+      "id": "Standing_Military_Press",
+      "group": "Shoulders",
+      "name_en": "Standing Military Press",
+      "name_pl": "Wyciskanie żołnierskie stojąc",
+      "name_pl_dataset": "Stała prasa wojskowa",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Start by placing a barbell that is about chest high on a squat rack. Once you have selected the weights, grab the barbell using a pronated (palms facing forward) grip. Make sure to grip the bar wider than shoulder width apart from each other.",
+        "Slightly bend the knees and place the barbell on your collar bone. Lift the barbell up keeping it lying on your chest. Take a step back and position your feet shoulder width apart from each other.",
+        "Once you pick up the barbell with the correct grip length, lift the bar up over your head by locking your arms. Hold at about shoulder level and slightly in front of your head. This is your starting position.",
+        "Lower the bar down to the collarbone slowly as you inhale.",
+        "Lift the bar back up to the starting position as you exhale.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Ustaw sztangę w klatce do przysiadów mniej więcej na wysokości klatki piersiowej. Po dobraniu obciążenia chwyć gryf nachwytem (dłonie skierowane od siebie), szerzej niż na szerokość barków.",
+        "Lekko ugnij kolana i oprzyj sztangę na obojczykach. Zdejmij ją ze stojaków, trzymając ją na klatce piersiowej, cofnij się o krok i ustaw stopy na szerokość barków.",
+        "Wyciśnij sztangę nad głowę do pełnego wyprostu rąk, nieco przed linią głowy. To pozycja wyjściowa.",
+        "Na wdechu powoli opuść sztangę do obojczyków.",
+        "Na wydechu wyciśnij sztangę z powrotem do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Dumbbell_Shoulder_Press",
+      "group": "Shoulders",
+      "name_en": "Dumbbell Shoulder Press",
+      "name_pl": "Wyciskanie hantli nad głowę",
+      "name_pl_dataset": "Wyciskanie ramion ze hantlami",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "intermediate",
+      "instructions_en": [
+        "While holding a dumbbell in each hand, sit on a military press bench or utility bench that has back support. Place the dumbbells upright on top of your thighs.",
+        "Now raise the dumbbells to shoulder height one at a time using your thighs to help propel them up into position.",
+        "Make sure to rotate your wrists so that the palms of your hands are facing forward. This is your starting position.",
+        "Now, exhale and push the dumbbells upward until they touch at the top.",
+        "Then, after a brief pause at the top contracted position, slowly lower the weights back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Z hantlami w rękach usiądź na ławce z oparciem. Oprzyj hantle pionowo na udach.",
+        "Unieś hantle po jednym na wysokość barków, pomagając sobie udami.",
+        "Obróć nadgarstki tak, aby dłonie były skierowane do przodu. To pozycja wyjściowa.",
+        "Na wydechu wyciśnij hantle w górę, aż zetkną się nad głową.",
+        "Po krótkiej pauzie w górnej pozycji, na wdechu powoli opuść hantle do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Side_Lateral_Raise",
+      "group": "Shoulders",
+      "name_en": "Side Lateral Raise",
+      "name_pl": "Unoszenie hantli bokiem",
+      "name_pl_dataset": "Uniesienie boczne w bok",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Pick a couple of dumbbells and stand with a straight torso and the dumbbells by your side at arms length with the palms of the hand facing you. This will be your starting position.",
+        "While maintaining the torso in a stationary position (no swinging), lift the dumbbells to your side with a slight bend on the elbow and the hands slightly tilted forward as if pouring water in a glass. Continue to go up until you arms are parallel to the floor. Exhale as you execute this movement and pause for a second at the top.",
+        "Lower the dumbbells back down slowly to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Weź dwa hantle i stań wyprostowany, z hantlami w opuszczonych rękach po bokach ciała i dłońmi skierowanymi do siebie. To pozycja wyjściowa.",
+        "Z nieruchomym tułowiem (bez bujania) unieś hantle bokiem, z lekko ugiętymi łokciami i dłońmi lekko pochylonymi do przodu, jakbyś nalewał wodę do szklanki. Unoś, aż ręce będą równoległe do podłogi. Podczas unoszenia wykonuj wydech i zatrzymaj się na sekundę w górze.",
+        "Na wdechu powoli opuść hantle do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Reverse_Flyes",
+      "group": "Shoulders",
+      "name_en": "Reverse Flyes",
+      "name_pl": "Odwrotne rozpiętki z hantlami",
+      "name_pl_dataset": "Odwrotne muchy",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "To begin, lie down on an incline bench with the chest and stomach pressing against the incline. Have the dumbbells in each hand with the palms facing each other (neutral grip).",
+        "Extend the arms in front of you so that they are perpendicular to the angle of the bench. The legs should be stationary while applying pressure with the ball of your toes. This is the starting position.",
+        "Maintaining the slight bend of the elbows, move the weights out and away from each other (to the side) in an arc motion while exhaling. Tip: Try to squeeze your shoulder blades together to get the best results from this exercise.",
+        "The arms should be elevated until they are parallel to the floor.",
+        "Feel the contraction and slowly lower the weights back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Połóż się przodem na ławce skośnej, opierając o nią klatkę piersiową i brzuch. Trzymaj hantle chwytem neutralnym (dłonie skierowane do siebie).",
+        "Wyprostuj ręce przed sobą tak, aby były prostopadłe do oparcia ławki. Nogi pozostają nieruchome, oparte na przedniej części stóp. To pozycja wyjściowa.",
+        "Z lekko ugiętymi łokciami, na wydechu rozłóż ręce na boki łukiem. Staraj się ściągnąć łopatki, aby najlepiej wykorzystać ćwiczenie.",
+        "Unoś ręce, aż będą równoległe do podłogi.",
+        "Poczuj napięcie mięśni i na wdechu powoli opuść hantle do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Face_Pull",
+      "group": "Shoulders",
+      "name_en": "Face Pull",
+      "name_pl": "Przyciąganie liny do twarzy (face pull)",
+      "name_pl_dataset": "Przyciąganie twarzy",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "intermediate",
+      "instructions_en": [
+        "Facing a high pulley with a rope or dual handles attached, pull the weight directly towards your face, separating your hands as you do so. Keep your upper arms parallel to the ground."
+      ],
+      "instructions_pl": [
+        "Stań przodem do wyciągu górnego z zamocowaną liną lub dwoma uchwytami i przyciągnij ciężar prosto w stronę twarzy, rozsuwając przy tym dłonie. Ramiona utrzymuj równolegle do podłogi."
+      ]
+    },
+    {
+      "id": "Arnold_Dumbbell_Press",
+      "group": "Shoulders",
+      "name_en": "Arnold Dumbbell Press",
+      "name_pl": "Wyciskanie Arnolda",
+      "name_pl_dataset": "Wyciskanie hantli Arnolda",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "intermediate",
+      "instructions_en": [
+        "Sit on an exercise bench with back support and hold two dumbbells in front of you at about upper chest level with your palms facing your body and your elbows bent. Tip: Your arms should be next to your torso. The starting position should look like the contracted portion of a dumbbell curl.",
+        "Now to perform the movement, raise the dumbbells as you rotate the palms of your hands until they are facing forward.",
+        "Continue lifting the dumbbells until your arms are extended above you in straight arm position. Breathe out as you perform this portion of the movement.",
+        "After a second pause at the top, begin to lower the dumbbells to the original position by rotating the palms of your hands towards you. Tip: The left arm will be rotated in a counter clockwise manner while the right one will be rotated clockwise. Breathe in as you perform this portion of the movement.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Usiądź na ławce z oparciem i trzymaj dwa hantle przed sobą mniej więcej na wysokości górnej części klatki piersiowej, z dłońmi skierowanymi do siebie i ugiętymi łokciami. Ręce są blisko tułowia. Pozycja wyjściowa przypomina górną fazę uginania ramion z hantlami.",
+        "Unoś hantle, obracając dłonie, aż będą skierowane do przodu.",
+        "Na wydechu wyciskaj hantle, aż ręce będą wyprostowane nad głową.",
+        "Po sekundzie pauzy w górze, na wdechu opuść hantle do pozycji wyjściowej, obracając dłonie z powrotem do siebie. Lewa ręka obraca się przeciwnie do ruchu wskazówek zegara, prawa zgodnie z nim.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Front_Dumbbell_Raise",
+      "group": "Shoulders",
+      "name_en": "Front Dumbbell Raise",
+      "name_pl": "Unoszenie hantli przodem",
+      "name_pl_dataset": "Unoszenie hantli w przód",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Pick a couple of dumbbells and stand with a straight torso and the dumbbells on front of your thighs at arms length with the palms of the hand facing your thighs. This will be your starting position.",
+        "While maintaining the torso stationary (no swinging), lift the left dumbbell to the front with a slight bend on the elbow and the palms of the hands always facing down. Continue to go up until you arm is slightly above parallel to the floor. Exhale as you execute this portion of the movement and pause for a second at the top. Inhale after the second pause.",
+        "Now lower the dumbbell back down slowly to the starting position as you simultaneously lift the right dumbbell.",
+        "Continue alternating in this fashion until all of the recommended amount of repetitions have been performed for each arm."
+      ],
+      "instructions_pl": [
+        "Weź dwa hantle i stań wyprostowany, z hantlami przed udami na wyprostowanych rękach i dłońmi skierowanymi do ud. To pozycja wyjściowa.",
+        "Z nieruchomym tułowiem (bez bujania) unieś lewy hantel przed siebie, z lekko ugiętym łokciem i dłonią cały czas skierowaną w dół. Unoś, aż ręka znajdzie się nieco powyżej poziomu. Podczas unoszenia wykonuj wydech i zatrzymaj się na sekundę w górze. Po pauzie zrób wdech.",
+        "Powoli opuść hantel do pozycji wyjściowej, jednocześnie unosząc prawy.",
+        "Kontynuuj naprzemiennie, aż wykonasz zalecaną liczbę powtórzeń każdą ręką."
+      ]
+    },
+    {
+      "id": "Upright_Barbell_Row",
+      "group": "Shoulders",
+      "name_en": "Upright Barbell Row",
+      "name_pl": "Podciąganie sztangi wzdłuż tułowia",
+      "name_pl_dataset": "Wiersz ze sztangą w pozycji pionowej",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Grasp a barbell with an overhand grip that is slightly less than shoulder width. The bar should be resting on the top of your thighs with your arms extended and a slight bend in your elbows. Your back should also be straight. This will be your starting position.",
+        "Now exhale and use the sides of your shoulders to lift the bar, raising your elbows up and to the side. Keep the bar close to your body as you raise it. Continue to lift the bar until it nearly touches your chin. Tip: Your elbows should drive the motion, and should always be higher than your forearms. Remember to keep your torso stationary and pause for a second at the top of the movement.",
+        "Lower the bar back down slowly to the starting position. Inhale as you perform this portion of the movement.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Chwyć sztangę nachwytem, nieco węziej niż na szerokość barków. Sztanga opiera się o uda, ręce są wyprostowane z lekko ugiętymi łokciami, a plecy proste. To pozycja wyjściowa.",
+        "Na wydechu unieś sztangę pracą bocznych aktonów barków, prowadząc łokcie w górę i na boki. Prowadź sztangę blisko ciała, aż prawie dotknie brody. Ruch prowadzą łokcie, które przez cały czas są wyżej niż przedramiona. Tułów pozostaje nieruchomy. Zatrzymaj się na sekundę w górze.",
+        "Na wdechu powoli opuść sztangę do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Band_Pull_Apart",
+      "group": "Shoulders",
+      "name_en": "Band Pull Apart",
+      "name_pl": "Rozciąganie gumy przed sobą",
+      "name_pl_dataset": "Zespół rozciągnij",
+      "equipment": "resistance band",
+      "equipment_catalog": "bands",
+      "level": "beginner",
+      "instructions_en": [
+        "Begin with your arms extended straight out in front of you, holding the band with both hands.",
+        "Initiate the movement by performing a reverse fly motion, moving your hands out laterally to your sides.",
+        "Keep your elbows extended as you perform the movement, bringing the band to your chest. Ensure that you keep your shoulders back during the exercise.",
+        "Pause as you complete the movement, returning to the starting position under control."
+      ],
+      "instructions_pl": [
+        "Wyprostuj ręce przed sobą, trzymając gumę obiema dłońmi.",
+        "Rozpocznij ruch jak przy odwrotnych rozpiętkach, rozsuwając dłonie na boki.",
+        "Z prostymi łokciami prowadź gumę do klatki piersiowej. Przez cały czas trzymaj barki ściągnięte do tyłu.",
+        "Zatrzymaj się na końcu ruchu i pod kontrolą wróć do pozycji wyjściowej."
+      ]
+    },
+    {
+      "id": "Seated_Bent-Over_Rear_Delt_Raise",
+      "group": "Shoulders",
+      "name_en": "Seated Bent-Over Rear Delt Raise",
+      "name_pl": "Unoszenie hantli bokiem w opadzie tułowia siedząc",
+      "name_pl_dataset": "Unoszenie tylnych naramienników w pozycji siedzącej i pochylonej",
+      "equipment": "dumbbell and bench",
+      "equipment_catalog": "dumbbell",
+      "level": "intermediate",
+      "instructions_en": [
+        "Place a couple of dumbbells looking forward in front of a flat bench.",
+        "Sit on the end of the bench with your legs together and the dumbbells behind your calves.",
+        "Bend at the waist while keeping the back straight in order to pick up the dumbbells. The palms of your hands should be facing each other as you pick them. This will be your starting position.",
+        "Keeping your torso forward and stationary, and the arms slightly bent at the elbows, lift the dumbbells straight to the side until both arms are parallel to the floor. Exhale as you lift the weights. (Note: avoid swinging the torso or bringing the arms back as opposed to the side.)",
+        "After a one second contraction at the top, slowly lower the dumbbells back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Postaw dwa hantle przed płaską ławką.",
+        "Usiądź na końcu ławki ze złączonymi nogami, tak aby hantle znalazły się za łydkami.",
+        "Pochyl się w biodrach z prostymi plecami i podnieś hantle. Dłonie są skierowane do siebie. To pozycja wyjściowa.",
+        "Z pochylonym, nieruchomym tułowiem i lekko ugiętymi łokciami, na wydechu unieś hantle na boki, aż ręce będą równoległe do podłogi. Nie bujaj tułowiem i prowadź ręce na boki, nie do tyłu.",
+        "Po sekundzie skurczu w górze powoli opuść hantle do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Machine_Shoulder_Military_Press",
+      "group": "Shoulders",
+      "name_en": "Machine Shoulder (Military) Press",
+      "name_pl": "Wyciskanie nad głowę na maszynie",
+      "name_pl_dataset": "Prasa na ramię maszynowe (wojskowa).",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "Sit down on the Shoulder Press Machine and select the weight.",
+        "Grab the handles to your sides as you keep the elbows bent and in line with your torso. This will be your starting position.",
+        "Now lift the handles as you exhale and you extend the arms fully. At the top of the position make sure that you hold the contraction for a second.",
+        "Lower the handles slowly back to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Usiądź na maszynie do wyciskania nad głowę i wybierz obciążenie.",
+        "Chwyć uchwyty po bokach, z łokciami ugiętymi i w linii tułowia. To pozycja wyjściowa.",
+        "Na wydechu wyciśnij uchwyty w górę do pełnego wyprostu rąk. W górnej pozycji utrzymaj skurcz przez sekundę.",
+        "Na wdechu powoli opuść uchwyty do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Barbell_Curl",
+      "group": "Arms",
+      "name_en": "Barbell Curl",
+      "name_pl": "Uginanie ramion ze sztangą",
+      "name_pl_dataset": "Uginanie sztangi",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Stand up with your torso upright while holding a barbell at a shoulder-width grip. The palm of your hands should be facing forward and the elbows should be close to the torso. This will be your starting position.",
+        "While holding the upper arms stationary, curl the weights forward while contracting the biceps as you breathe out. Tip: Only the forearms should move.",
+        "Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second and squeeze the biceps hard.",
+        "Slowly begin to bring the bar back to starting position as your breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Stań wyprostowany, trzymając sztangę na szerokość barków. Dłonie są skierowane do przodu, a łokcie blisko tułowia. To pozycja wyjściowa.",
+        "Z nieruchomymi ramionami, na wydechu ugnij ręce, napinając bicepsy. Porusza się tylko przedramię.",
+        "Uginaj, aż bicepsy będą w pełni napięte, a sztanga znajdzie się na wysokości barków. Utrzymaj skurcz przez sekundę, mocno napinając bicepsy.",
+        "Na wdechu powoli opuść sztangę do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Hammer_Curls",
+      "group": "Arms",
+      "name_en": "Hammer Curls",
+      "name_pl": "Uginanie ramion z hantlami chwytem młotkowym",
+      "name_pl_dataset": "Loki młotkowe",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Stand up with your torso upright and a dumbbell on each hand being held at arms length. The elbows should be close to the torso.",
+        "The palms of the hands should be facing your torso. This will be your starting position.",
+        "Now, while holding your upper arm stationary, exhale and curl the weight forward while contracting the biceps. Continue to raise the weight until the biceps are fully contracted and the dumbbell is at shoulder level. Hold the contracted position for a brief moment as you squeeze the biceps. Tip: Focus on keeping the elbow stationary and only moving your forearm.",
+        "After the brief pause, inhale and slowly begin the lower the dumbbells back down to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Stań wyprostowany, z hantlami w opuszczonych rękach. Łokcie są blisko tułowia.",
+        "Dłonie są skierowane do tułowia. To pozycja wyjściowa.",
+        "Z nieruchomym ramieniem, na wydechu ugnij rękę, napinając biceps. Unoś hantel, aż biceps będzie w pełni napięty, a hantel znajdzie się na wysokości barku. Utrzymaj krótko skurcz. Łokieć pozostaje nieruchomy, porusza się tylko przedramię.",
+        "Po krótkiej pauzie, na wdechu powoli opuść hantle do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Preacher_Curl",
+      "group": "Arms",
+      "name_en": "Preacher Curl",
+      "name_pl": "Uginanie ramion na modlitewniku",
+      "name_pl_dataset": "Kaznodzieja Curl",
+      "equipment": "barbell",
+      "equipment_catalog": "barbell",
+      "level": "beginner",
+      "instructions_en": [
+        "To perform this movement you will need a preacher bench and an E-Z bar. Grab the E-Z curl bar at the close inner handle (either have someone hand you the bar which is preferable or grab the bar from the front bar rest provided by most preacher benches). The palm of your hands should be facing forward and they should be slightly tilted inwards due to the shape of the bar.",
+        "With the upper arms positioned against the preacher bench pad and the chest against it, hold the E-Z Curl Bar at shoulder length. This will be your starting position.",
+        "As you breathe in, slowly lower the bar until your upper arm is extended and the biceps is fully stretched.",
+        "As you exhale, use the biceps to curl the weight up until your biceps is fully contracted and the bar is at shoulder height. Squeeze the biceps hard and hold this position for a second.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Do ćwiczenia potrzebny jest modlitewnik i sztanga łamana. Chwyć sztangę łamaną za wewnętrzne, wąskie wygięcia (najlepiej, gdy ktoś ci ją poda, albo zdejmij ją z podpórki modlitewnika). Dłonie są skierowane do przodu i, przez kształt gryfu, lekko skręcone do środka.",
+        "Oprzyj ramiona i klatkę piersiową o poduszkę modlitewnika i trzymaj sztangę na wysokości barków. To pozycja wyjściowa.",
+        "Na wdechu powoli opuszczaj sztangę, aż ręce będą wyprostowane, a bicepsy w pełni rozciągnięte.",
+        "Na wydechu ugnij ręce pracą bicepsów, aż będą w pełni napięte, a sztanga znajdzie się na wysokości barków. Mocno napnij bicepsy i utrzymaj tę pozycję przez sekundę.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Triceps_Pushdown_-_Rope_Attachment",
+      "group": "Arms",
+      "name_en": "Triceps Pushdown - Rope Attachment",
+      "name_pl": "Prostowanie ramion na wyciągu z liną",
+      "name_pl_dataset": "Wyciskanie tricepsów – mocowanie do liny",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner",
+      "instructions_en": [
+        "Attach a rope attachment to a high pulley and grab with a neutral grip (palms facing each other).",
+        "Standing upright with the torso straight and a very small inclination forward, bring the upper arms close to your body and perpendicular to the floor. The forearms should be pointing up towards the pulley as they hold the rope with the palms facing each other. This is your starting position.",
+        "Using the triceps, bring the rope down as you bring each side of the rope to the side of your thighs. At the end of the movement the arms are fully extended and perpendicular to the floor. The upper arms should always remain stationary next to your torso and only the forearms should move. Exhale as you perform this movement.",
+        "After holding for a second, at the contracted position, bring the rope slowly up to the starting point. Breathe in as you perform this step.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Zamocuj linę na wyciągu górnym i chwyć ją chwytem neutralnym (dłonie skierowane do siebie).",
+        "Stań wyprostowany, z tułowiem minimalnie pochylonym do przodu. Ramiona trzymaj przy tułowiu, prostopadle do podłogi. Przedramiona są skierowane w górę, w stronę wyciągu. To pozycja wyjściowa.",
+        "Na wydechu pracą tricepsów ściągnij linę w dół, prowadząc jej końce do boków ud. Na końcu ruchu ręce są w pełni wyprostowane i prostopadłe do podłogi. Ramiona pozostają nieruchomo przy tułowiu, porusza się tylko przedramię.",
+        "Po sekundzie w pozycji skurczu, na wdechu powoli pozwól linie wrócić do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "EZ-Bar_Skullcrusher",
+      "group": "Arms",
+      "name_en": "EZ-Bar Skullcrusher",
+      "name_pl": "Wyciskanie francuskie sztangą łamaną leżąc",
+      "name_pl_dataset": "Kruszarka Czaszek EZ-Bar",
+      "equipment": "EZ curl bar",
+      "equipment_catalog": "e-z curl bar",
+      "level": "beginner",
+      "instructions_en": [
+        "Using a close grip, lift the EZ bar and hold it with your elbows in as you lie on the bench. Your arms should be perpendicular to the floor. This will be your starting position.",
+        "Keeping the upper arms stationary, lower the bar by allowing the elbows to flex. Inhale as you perform this portion of the movement. Pause once the bar is directly above the forehead.",
+        "Lift the bar back to the starting position by extending the elbow and exhaling.",
+        "Repeat."
+      ],
+      "instructions_pl": [
+        "Chwyć sztangę łamaną wąskim chwytem i połóż się na ławce, trzymając ją z łokciami blisko siebie. Ręce są prostopadłe do podłogi. To pozycja wyjściowa.",
+        "Z nieruchomymi ramionami, na wdechu opuszczaj sztangę, uginając łokcie. Zatrzymaj się, gdy sztanga znajdzie się tuż nad czołem.",
+        "Na wydechu unieś sztangę do pozycji wyjściowej, prostując łokcie.",
+        "Powtórz."
+      ]
+    },
+    {
+      "id": "Dumbbell_Bicep_Curl",
+      "group": "Arms",
+      "name_en": "Dumbbell Bicep Curl",
+      "name_pl": "Uginanie ramion z hantlami",
+      "name_pl_dataset": "Uginanie bicepsów ze sztangą",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Stand up straight with a dumbbell in each hand at arm's length. Keep your elbows close to your torso and rotate the palms of your hands until they are facing forward. This will be your starting position.",
+        "Now, keeping the upper arms stationary, exhale and curl the weights while contracting your biceps. Continue to raise the weights until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a brief pause as you squeeze your biceps.",
+        "Then, inhale and slowly begin to lower the dumbbells back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Stań wyprostowany, z hantlami w opuszczonych rękach. Łokcie trzymaj blisko tułowia i obróć dłonie do przodu. To pozycja wyjściowa.",
+        "Z nieruchomymi ramionami, na wydechu ugnij ręce, napinając bicepsy. Unoś hantle, aż bicepsy będą w pełni napięte, a hantle znajdą się na wysokości barków. Utrzymaj krótko skurcz.",
+        "Na wdechu powoli opuść hantle do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Concentration_Curls",
+      "group": "Arms",
+      "name_en": "Concentration Curls",
+      "name_pl": "Uginanie ramienia z hantlem w podporze o udo",
+      "name_pl_dataset": "Loki koncentracyjne",
+      "equipment": "dumbbell and bench",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Sit down on a flat bench with one dumbbell in front of you between your legs. Your legs should be spread with your knees bent and feet on the floor.",
+        "Use your right arm to pick the dumbbell up. Place the back of your right upper arm on the top of your inner right thigh. Rotate the palm of your hand until it is facing forward away from your thigh. Tip: Your arm should be extended and the dumbbell should be above the floor. This will be your starting position.",
+        "While holding the upper arm stationary, curl the weights forward while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Tip: At the top of the movement make sure that the little finger of your arm is higher than your thumb. This guarantees a good contraction. Hold the contracted position for a second as you squeeze the biceps.",
+        "Slowly begin to bring the dumbbells back to starting position as your breathe in. Caution: Avoid swinging motions at any time.",
+        "Repeat for the recommended amount of repetitions. Then repeat the movement with the left arm."
+      ],
+      "instructions_pl": [
+        "Usiądź na płaskiej ławce, z hantlem na podłodze między nogami. Nogi są rozstawione, kolana ugięte, a stopy na podłodze.",
+        "Podnieś hantel prawą ręką. Oprzyj tył prawego ramienia o wewnętrzną stronę prawego uda. Obróć dłoń do przodu, od uda. Ręka jest wyprostowana, a hantel nad podłogą. To pozycja wyjściowa.",
+        "Z nieruchomym ramieniem, na wydechu ugnij rękę, napinając biceps. Porusza się tylko przedramię. Unoś, aż biceps będzie w pełni napięty, a hantel na wysokości barku. W górze mały palec powinien być wyżej niż kciuk, co zapewnia dobry skurcz. Utrzymaj skurcz przez sekundę.",
+        "Na wdechu powoli opuść hantel do pozycji wyjściowej. Unikaj bujania.",
+        "Powtórz zalecaną liczbę razy, a następnie wykonaj ćwiczenie lewą ręką."
+      ]
+    },
+    {
+      "id": "EZ-Bar_Curl",
+      "group": "Arms",
+      "name_en": "EZ-Bar Curl",
+      "name_pl": "Uginanie ramion ze sztangą łamaną",
+      "name_pl_dataset": "EZ-Bar Curl",
+      "equipment": "EZ bar",
+      "equipment_catalog": "e-z curl bar",
+      "level": "beginner",
+      "instructions_en": [
+        "Stand up straight while holding an EZ curl bar at the wide outer handle. The palms of your hands should be facing forward and slightly tilted inward due to the shape of the bar. Keep your elbows close to your torso. This will be your starting position.",
+        "Now, while keeping your upper arms stationary, exhale and curl the weights forward while contracting the biceps. Focus on only moving your forearms.",
+        "Continue to raise the weight until your biceps are fully contracted and the bar is at shoulder level. Hold the top contracted position for a moment and squeeze the biceps.",
+        "Then inhale and slowly lower the bar back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Stań wyprostowany, trzymając sztangę łamaną za szersze, zewnętrzne wygięcia. Dłonie są skierowane do przodu i, przez kształt gryfu, lekko skręcone do środka. Łokcie trzymaj blisko tułowia. To pozycja wyjściowa.",
+        "Z nieruchomymi ramionami, na wydechu ugnij ręce, napinając bicepsy. Porusza się tylko przedramię.",
+        "Unoś, aż bicepsy będą w pełni napięte, a sztanga znajdzie się na wysokości barków. Utrzymaj krótko skurcz.",
+        "Na wdechu powoli opuść sztangę do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Incline_Dumbbell_Curl",
+      "group": "Arms",
+      "name_en": "Incline Dumbbell Curl",
+      "name_pl": "Uginanie ramion z hantlami na ławce skośnej",
+      "name_pl_dataset": "Uginanie hantli w pozycji pochylonej",
+      "equipment": "dumbbell and incline bench",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Sit back on an incline bench with a dumbbell in each hand held at arms length. Keep your elbows close to your torso and rotate the palms of your hands until they are facing forward. This will be your starting position.",
+        "While holding the upper arm stationary, curl the weights forward while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a second.",
+        "Slowly begin to bring the dumbbells back to starting position as your breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Usiądź na ławce skośnej, opierając plecy, z hantlami w opuszczonych rękach. Łokcie trzymaj blisko tułowia i obróć dłonie do przodu. To pozycja wyjściowa.",
+        "Z nieruchomymi ramionami, na wydechu ugnij ręce, napinając bicepsy. Porusza się tylko przedramię. Unoś, aż bicepsy będą w pełni napięte, a hantle na wysokości barków. Utrzymaj skurcz przez sekundę.",
+        "Na wdechu powoli opuść hantle do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Triceps_Pushdown",
+      "group": "Arms",
+      "name_en": "Triceps Pushdown",
+      "name_pl": "Prostowanie ramion na wyciągu górnym z drążkiem",
+      "name_pl_dataset": "Wyciskanie tricepsów",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner",
+      "instructions_en": [
+        "Attach a straight or angled bar to a high pulley and grab with an overhand grip (palms facing down) at shoulder width.",
+        "Standing upright with the torso straight and a very small inclination forward, bring the upper arms close to your body and perpendicular to the floor. The forearms should be pointing up towards the pulley as they hold the bar. This is your starting position.",
+        "Using the triceps, bring the bar down until it touches the front of your thighs and the arms are fully extended perpendicular to the floor. The upper arms should always remain stationary next to your torso and only the forearms should move. Exhale as you perform this movement.",
+        "After a second hold at the contracted position, bring the bar slowly up to the starting point. Breathe in as you perform this step.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Zamocuj prosty lub łamany drążek na wyciągu górnym i chwyć go nachwytem (dłonie skierowane w dół) na szerokość barków.",
+        "Stań wyprostowany, z tułowiem minimalnie pochylonym do przodu. Ramiona trzymaj przy tułowiu, prostopadle do podłogi. Przedramiona są skierowane w górę, w stronę wyciągu. To pozycja wyjściowa.",
+        "Na wydechu pracą tricepsów ściągnij drążek w dół, aż dotknie przodu ud, a ręce będą w pełni wyprostowane, prostopadle do podłogi. Ramiona pozostają nieruchomo przy tułowiu, porusza się tylko przedramię.",
+        "Po sekundzie w pozycji skurczu, na wdechu powoli pozwól drążkowi wrócić do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Standing_Dumbbell_Triceps_Extension",
+      "group": "Arms",
+      "name_en": "Standing Dumbbell Triceps Extension",
+      "name_pl": "Wyciskanie francuskie hantla stojąc",
+      "name_pl_dataset": "Rozciąganie tricepsów ze sztangielkami w pozycji stojącej",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "To begin, stand up with a dumbbell held by both hands. Your feet should be about shoulder width apart from each other. Slowly use both hands to grab the dumbbell and lift it over your head until both arms are fully extended.",
+        "The resistance should be resting in the palms of your hands with your thumbs around it. The palm of the hands should be facing up towards the ceiling. This will be your starting position.",
+        "Keeping your upper arms close to your head with elbows in and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
+        "Go back to the starting position by using the triceps to raise the dumbbell. Breathe out as you perform this step.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Stań ze stopami na szerokość barków. Chwyć hantel obiema rękami i unieś go nad głowę do pełnego wyprostu rąk.",
+        "Hantel opiera się o wnętrza dłoni, a kciuki obejmują jego rączkę. Dłonie są skierowane w górę. To pozycja wyjściowa.",
+        "Z ramionami blisko głowy, łokciami skierowanymi do przodu i prostopadle do podłogi, na wdechu opuszczaj hantel łukiem za głowę, aż przedramiona dotkną bicepsów. Ramiona pozostają nieruchome, porusza się tylko przedramię.",
+        "Na wydechu wróć do pozycji wyjściowej, unosząc hantel pracą tricepsów.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Tricep_Dumbbell_Kickback",
+      "group": "Arms",
+      "name_en": "Tricep Dumbbell Kickback",
+      "name_pl": "Prostowanie ramion z hantlami w opadzie tułowia",
+      "name_pl_dataset": "Odrzut hantli na triceps",
+      "equipment": "dumbbell",
+      "equipment_catalog": "dumbbell",
+      "level": "beginner",
+      "instructions_en": [
+        "Start with a dumbbell in each hand and your palms facing your torso. Keep your back straight with a slight bend in the knees and bend forward at the waist. Your torso should be almost parallel to the floor. Make sure to keep your head up. Your upper arms should be close to your torso and parallel to the floor. Your forearms should be pointed towards the floor as you hold the weights. There should be a 90-degree angle formed between your forearm and upper arm. This is your starting position.",
+        "Now, while keeping your upper arms stationary, exhale and use your triceps to lift the weights until the arm is fully extended. Focus on moving the forearm.",
+        "After a brief pause at the top contraction, inhale and slowly lower the dumbbells back down to the starting position.",
+        "Repeat the movement for the prescribed amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Weź hantle w obie ręce, z dłońmi skierowanymi do tułowia. Z prostymi plecami i lekko ugiętymi kolanami pochyl się w biodrach, aż tułów będzie niemal równoległy do podłogi. Trzymaj głowę uniesioną. Ramiona są blisko tułowia i równoległe do podłogi, przedramiona skierowane w dół, a kąt w łokciach wynosi 90 stopni. To pozycja wyjściowa.",
+        "Z nieruchomymi ramionami, na wydechu wyprostuj ręce pracą tricepsów. Porusza się tylko przedramię.",
+        "Po krótkiej pauzie w pozycji skurczu, na wdechu powoli opuść hantle do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Bench_Dips",
+      "group": "Arms",
+      "name_en": "Bench Dips",
+      "name_pl": "Pompki w podporze tyłem na ławce",
+      "name_pl_dataset": "Spadki na ławce",
+      "equipment": "bench",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "For this exercise you will need to place a bench behind your back. With the bench perpendicular to your body, and while looking away from it, hold on to the bench on its edge with the hands fully extended, separated at shoulder width. The legs will be extended forward, bent at the waist and perpendicular to your torso. This will be your starting position.",
+        "Slowly lower your body as you inhale by bending at the elbows until you lower yourself far enough to where there is an angle slightly smaller than 90 degrees between the upper arm and the forearm. Tip: Keep the elbows as close as possible throughout the movement. Forearms should always be pointing down.",
+        "Using your triceps to bring your torso up again, lift yourself back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Ustaw ławkę za plecami, prostopadle do ciała, i stań tyłem do niej. Oprzyj dłonie o jej krawędź na szerokość barków, z wyprostowanymi rękami. Nogi są wyprostowane przed tobą, a tułów zgięty w biodrach pod kątem prostym do nóg. To pozycja wyjściowa.",
+        "Na wdechu powoli opuszczaj ciało, uginając łokcie, aż kąt między ramieniem a przedramieniem będzie nieco mniejszy niż 90 stopni. Trzymaj łokcie jak najbliżej siebie, a przedramiona skierowane w dół.",
+        "Wypchnij tułów w górę pracą tricepsów i wróć do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Plank",
+      "group": "Core",
+      "name_en": "Plank",
+      "name_pl": "Deska",
+      "name_pl_dataset": "Deska",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "Get into a prone position on the floor, supporting your weight on your toes and your forearms. Your arms are bent and directly below the shoulder.",
+        "Keep your body straight at all times, and hold this position as long as possible. To increase difficulty, an arm or leg can be raised."
+      ],
+      "instructions_pl": [
+        "Połóż się przodem na podłodze i oprzyj ciężar ciała na palcach stóp i przedramionach. Ręce są ugięte, a łokcie znajdują się dokładnie pod barkami.",
+        "Utrzymuj ciało w linii prostej i wytrzymaj w tej pozycji jak najdłużej. Aby utrudnić ćwiczenie, unieś jedną rękę lub nogę."
+      ]
+    },
+    {
+      "id": "Crunches",
+      "group": "Core",
+      "name_en": "Crunches",
+      "name_pl": "Brzuszki",
+      "name_pl_dataset": "Skurcze",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "Lie flat on your back with your feet flat on the ground, or resting on a bench with your knees bent at a 90 degree angle. If you are resting your feet on a bench, place them three to four inches apart and point your toes inward so they touch.",
+        "Now place your hands lightly on either side of your head keeping your elbows in. Tip: Don't lock your fingers behind your head.",
+        "While pushing the small of your back down in the floor to better isolate your abdominal muscles, begin to roll your shoulders off the floor.",
+        "Continue to push down as hard as you can with your lower back as you contract your abdominals and exhale. Your shoulders should come up off the floor only about four inches, and your lower back should remain on the floor. At the top of the movement, contract your abdominals hard and keep the contraction for a second. Tip: Focus on slow, controlled movement - don't cheat yourself by using momentum.",
+        "After the one second contraction, begin to come down slowly again to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Połóż się na plecach ze stopami płasko na podłodze albo opartymi o ławkę, z kolanami ugiętymi pod kątem 90 stopni. Jeśli opierasz stopy o ławkę, rozstaw je na 8–10 cm i skieruj palce do środka, tak aby się stykały.",
+        "Lekko oprzyj dłonie po bokach głowy, z łokciami skierowanymi do środka. Nie splataj palców za głową.",
+        "Dociskając odcinek lędźwiowy do podłogi, aby lepiej zaangażować mięśnie brzucha, zacznij unosić barki nad podłogę.",
+        "Na wydechu napinaj mięśnie brzucha, cały czas mocno dociskając odcinek lędźwiowy do podłogi. Barki unoszą się tylko na około 10 cm, a dolna część pleców pozostaje na podłodze. W górnej pozycji mocno napnij brzuch i utrzymaj skurcz przez sekundę. Wykonuj ruch powoli i pod kontrolą, bez zamachu.",
+        "Po sekundzie skurczu, na wdechu powoli wróć do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Hanging_Leg_Raise",
+      "group": "Core",
+      "name_en": "Hanging Leg Raise",
+      "name_pl": "Unoszenie nóg w zwisie",
+      "name_pl_dataset": "Unoszenie nóg w zwisie",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "expert",
+      "instructions_en": [
+        "Hang from a chin-up bar with both arms extended at arms length in top of you using either a wide grip or a medium grip. The legs should be straight down with the pelvis rolled slightly backwards. This will be your starting position.",
+        "Raise your legs until the torso makes a 90-degree angle with the legs. Exhale as you perform this movement and hold the contraction for a second or so.",
+        "Go back slowly to the starting position as you breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Zawiśnij na drążku na wyprostowanych rękach, chwytem szerokim lub średnim. Nogi są wyprostowane i skierowane w dół, a miednica lekko podwinięta. To pozycja wyjściowa.",
+        "Na wydechu unieś nogi, aż utworzą z tułowiem kąt prosty, i utrzymaj skurcz przez około sekundę.",
+        "Na wdechu powoli wróć do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Russian_Twist",
+      "group": "Core",
+      "name_en": "Russian Twist",
+      "name_pl": "Skręty tułowia siedząc (russian twist)",
+      "name_pl_dataset": "Rosyjski zwrot",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "intermediate",
+      "instructions_en": [
+        "Lie down on the floor placing your feet either under something that will not move or by having a partner hold them. Your legs should be bent at the knees.",
+        "Elevate your upper body so that it creates an imaginary V-shape with your thighs. Your arms should be fully extended in front of you perpendicular to your torso and with the hands clasped. This is the starting position.",
+        "Twist your torso to the right side until your arms are parallel with the floor while breathing out.",
+        "Hold the contraction for a second and move back to the starting position while breathing out. Now move to the opposite side performing the same techniques you applied to the right side.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Usiądź na podłodze z ugiętymi kolanami i stopami zaczepionymi pod czymś stabilnym albo przytrzymywanymi przez partnera.",
+        "Odchyl tułów tak, aby z udami tworzył literę V. Ręce wyprostuj przed sobą, prostopadle do tułowia, ze splecionymi dłońmi. To pozycja wyjściowa.",
+        "Na wydechu skręć tułów w prawo, aż ręce będą równoległe do podłogi.",
+        "Utrzymaj napięcie przez sekundę i na wdechu wróć do pozycji wyjściowej. Następnie wykonaj ten sam ruch w lewo.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Ab_Roller",
+      "group": "Core",
+      "name_en": "Ab Roller",
+      "name_pl": "Rollout na kółku do ćwiczeń brzucha",
+      "name_pl_dataset": "Wałek do brzucha",
+      "equipment": "ab wheel",
+      "equipment_catalog": "other",
+      "level": "intermediate",
+      "instructions_en": [
+        "Hold the Ab Roller with both hands and kneel on the floor.",
+        "Now place the ab roller on the floor in front of you so that you are on all your hands and knees (as in a kneeling push up position). This will be your starting position.",
+        "Slowly roll the ab roller straight forward, stretching your body into a straight position. Tip: Go down as far as you can without touching the floor with your body. Breathe in during this portion of the movement.",
+        "After a pause at the stretched position, start pulling yourself back to the starting position as you breathe out. Tip: Go slowly and keep your abs tight at all times."
+      ],
+      "instructions_pl": [
+        "Chwyć kółko obiema rękami i uklęknij na podłodze.",
+        "Postaw kółko na podłodze przed sobą, tak aby opierać się na dłoniach i kolanach, jak przy pompkach na kolanach. To pozycja wyjściowa.",
+        "Na wdechu powoli tocz kółko prosto przed siebie, wydłużając ciało do pozycji prostej. Schodź tak nisko, jak potrafisz, nie dotykając ciałem podłogi.",
+        "Po pauzie w pozycji wydłużonej, na wydechu wróć do pozycji wyjściowej. Ruch wykonuj powoli, cały czas z napiętym brzuchem."
+      ]
+    },
+    {
+      "id": "Mountain_Climbers",
+      "group": "Core",
+      "name_en": "Mountain Climbers",
+      "name_pl": "Wspinacz (mountain climbers)",
+      "name_pl_dataset": "Wspinacze górscy",
+      "equipment": "body only",
+      "equipment_catalog": null,
+      "level": "beginner",
+      "instructions_en": [
+        "Begin in a pushup position, with your weight supported by your hands and toes. Flexing the knee and hip, bring one leg until the knee is approximately under the hip. This will be your starting position.",
+        "Explosively reverse the positions of your legs, extending the bent leg until the leg is straight and supported by the toe, and bringing the other foot up with the hip and knee flexed. Repeat in an alternating fashion for 20-30 seconds."
+      ],
+      "instructions_pl": [
+        "Przyjmij pozycję jak do pompki, z ciężarem ciała na dłoniach i palcach stóp. Uginając kolano i biodro, przyciągnij jedną nogę, aż kolano znajdzie się mniej więcej pod biodrem. To pozycja wyjściowa.",
+        "Dynamicznie zamień nogi: wyprostuj ugiętą nogę, opierając ją na palcach, i jednocześnie przyciągnij drugą, uginając biodro i kolano. Zmieniaj nogi naprzemiennie przez 20–30 sekund."
+      ]
+    },
+    {
+      "id": "Dead_Bug",
+      "group": "Core",
+      "name_en": "Dead Bug",
+      "name_pl": "Martwy robak (dead bug)",
+      "name_pl_dataset": "Martwy Bug",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "Begin lying on your back with your hands extended above you toward the ceiling.",
+        "Bring your feet, knees, and hips up to 90 degrees.",
+        "Exhale hard to bring your ribcage down and flatten your back onto the floor, rotating your pelvis up and squeezing your glutes. Hold this position throughout the movement. This will be your starting position.",
+        "Initiate the exercise by extending one leg, straightening the knee and hip to bring the leg just above the ground.",
+        "Maintain the position of your lumbar and pelvis as you perform the movement, as your back is going to want to arch.",
+        "Stay tight and return the working leg to the starting position.",
+        "Repeat on the opposite side, alternating until the set is complete."
+      ],
+      "instructions_pl": [
+        "Połóż się na plecach, z rękami wyprostowanymi w górę, w stronę sufitu.",
+        "Unieś nogi tak, aby biodra i kolana były ugięte pod kątem 90 stopni.",
+        "Zrób mocny wydech, aby obniżyć żebra i docisnąć plecy do podłogi, podwijając miednicę i napinając pośladki. Utrzymuj tę pozycję przez całe ćwiczenie. To pozycja wyjściowa.",
+        "Wyprostuj jedną nogę w kolanie i biodrze, opuszczając ją tuż nad podłogę.",
+        "Przez cały ruch utrzymuj ustawienie odcinka lędźwiowego i miednicy, bo plecy będą miały tendencję do wyginania się.",
+        "Utrzymując napięcie, wróć nogą do pozycji wyjściowej.",
+        "Powtórz drugą stroną i kontynuuj naprzemiennie do końca serii."
+      ]
+    },
+    {
+      "id": "Sit-Up",
+      "group": "Core",
+      "name_en": "Sit-Up",
+      "name_pl": "Siady z leżenia",
+      "name_pl_dataset": "Przysiady",
+      "equipment": "bodyweight",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "Lie down on the floor placing your feet either under something that will not move or by having a partner hold them. Your legs should be bent at the knees.",
+        "Place your hands behind your head and lock them together by clasping your fingers. This is the starting position.",
+        "Elevate your upper body so that it creates an imaginary V-shape with your thighs. Breathe out when performing this part of the exercise.",
+        "Once you feel the contraction for a second, lower your upper body back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Połóż się na podłodze z ugiętymi kolanami i stopami zaczepionymi pod czymś stabilnym albo przytrzymywanymi przez partnera.",
+        "Spleć dłonie za głową. To pozycja wyjściowa.",
+        "Na wydechu unieś tułów, aż utworzy z udami literę V.",
+        "Poczuj skurcz przez sekundę i na wdechu opuść tułów do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Reverse_Crunch",
+      "group": "Core",
+      "name_en": "Reverse Crunch",
+      "name_pl": "Brzuszki odwrotne",
+      "name_pl_dataset": "Odwrócony kryzys",
+      "equipment": "bodyweight",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "Lie down on the floor with your legs fully extended and arms to the side of your torso with the palms on the floor. Your arms should be stationary for the entire exercise.",
+        "Move your legs up so that your thighs are perpendicular to the floor and feet are together and parallel to the floor. This is the starting position.",
+        "While inhaling, move your legs towards the torso as you roll your pelvis backwards and you raise your hips off the floor. At the end of this movement your knees will be touching your chest.",
+        "Hold the contraction for a second and move your legs back to the starting position while exhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Połóż się na podłodze z wyprostowanymi nogami i rękami wzdłuż tułowia, dłońmi na podłodze. Ręce pozostają nieruchome przez całe ćwiczenie.",
+        "Unieś nogi tak, aby uda były prostopadłe do podłogi, a złączone stopy równoległe do niej. To pozycja wyjściowa.",
+        "Na wydechu przyciągaj nogi do tułowia, podwijając miednicę i unosząc biodra nad podłogę. Na końcu ruchu kolana dotykają klatki piersiowej.",
+        "Utrzymaj skurcz przez sekundę i na wdechu wróć nogami do pozycji wyjściowej.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Cable_Crunch",
+      "group": "Core",
+      "name_en": "Cable Crunch",
+      "name_pl": "Brzuszki na wyciągu klęcząc (allahy)",
+      "name_pl_dataset": "Załamanie kabla",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner",
+      "instructions_en": [
+        "Kneel below a high pulley that contains a rope attachment.",
+        "Grasp cable rope attachment and lower the rope until your hands are placed next to your face.",
+        "Flex your hips slightly and allow the weight to hyperextend the lower back. This will be your starting position.",
+        "With the hips stationary, flex the waist as you contract the abs so that the elbows travel towards the middle of the thighs. Exhale as you perform this portion of the movement and hold the contraction for a second.",
+        "Slowly return to the starting position as you inhale. Tip: Make sure that you keep constant tension on the abs throughout the movement. Also, do not choose a weight so heavy that the lower back handles the brunt of the work.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Uklęknij pod wyciągiem górnym z zamocowaną liną.",
+        "Chwyć linę i ściągnij ją, aż dłonie znajdą się przy twarzy.",
+        "Lekko ugnij biodra i pozwól ciężarowi wyprostować odcinek lędźwiowy. To pozycja wyjściowa.",
+        "Z nieruchomymi biodrami, na wydechu zegnij tułów, napinając mięśnie brzucha, tak aby łokcie przesunęły się w stronę środka ud. Utrzymaj skurcz przez sekundę.",
+        "Na wdechu powoli wróć do pozycji wyjściowej. Przez cały ruch utrzymuj napięcie mięśni brzucha i nie wybieraj ciężaru tak dużego, że główną pracę przejmie odcinek lędźwiowy.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Pallof_Press",
+      "group": "Core",
+      "name_en": "Pallof Press",
+      "name_pl": "Pallof press (wypychanie linki przed siebie)",
+      "name_pl_dataset": "Prasa Pallofa",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner",
+      "instructions_en": [
+        "Connect a standard handle to a tower, and—if possible—position the cable to shoulder height. If not, a low pulley will suffice.",
+        "With your side to the cable, grab the handle with both hands and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable.",
+        "With your feet positioned hip-width apart and knees slightly bent, hold the cable to the middle of your chest. This will be your starting position.",
+        "Press the cable away from your chest, fully extending both arms. You core should be tight and engaged.",
+        "Hold the repetition for several seconds before returning to the starting position.",
+        "At the conclusion of the set, repeat facing the other direction."
+      ],
+      "instructions_pl": [
+        "Zamocuj zwykły uchwyt na wyciągu i, jeśli to możliwe, ustaw bloczek na wysokości barków. Jeśli nie, wystarczy dolny bloczek.",
+        "Stań bokiem do wyciągu, chwyć uchwyt obiema rękami i odsuń się od niego. Powinieneś stać mniej więcej na długość ręki od bloczka, z napiętą linką.",
+        "Ze stopami na szerokość bioder i lekko ugiętymi kolanami trzymaj uchwyt na środku klatki piersiowej. To pozycja wyjściowa.",
+        "Wypchnij uchwyt od klatki piersiowej do pełnego wyprostu rąk. Mięśnie tułowia są napięte i nie pozwalają się obrócić.",
+        "Utrzymaj tę pozycję przez kilka sekund i wróć do pozycji wyjściowej.",
+        "Po zakończeniu serii powtórz, stojąc drugim bokiem."
+      ]
+    },
+    {
+      "id": "Standing_Cable_Wood_Chop",
+      "group": "Core",
+      "name_en": "Standing Cable Wood Chop",
+      "name_pl": "Rąbanie drewna na wyciągu (wood chop)",
+      "name_pl_dataset": "Stojący rąbek drewna do kabli",
+      "equipment": "cable",
+      "equipment_catalog": "cable",
+      "level": "beginner",
+      "instructions_en": [
+        "Connect a standard handle to a tower, and move the cable to the highest pulley position.",
+        "With your side to the cable, grab the handle with one hand and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable. Your outstretched arm should be aligned with the cable.",
+        "With your feet positioned shoulder width apart, reach upward with your other hand and grab the handle with both hands. Your arms should still be fully extended.",
+        "In one motion, pull the handle down and across your body to your front knee while rotating your torso.",
+        "Keep your back and arms straight and core tight while you pivot your back foot and bend your knees to get a full range of motion.",
+        "Maintain your stance and straight arms. Return to the neutral position in a slow and controlled manner.",
+        "Repeat to failure.",
+        "Then, reposition and repeat the same series of movements on the opposite side."
+      ],
+      "instructions_pl": [
+        "Zamocuj zwykły uchwyt na wyciągu i ustaw bloczek w najwyższej pozycji.",
+        "Stań bokiem do wyciągu, chwyć uchwyt jedną ręką i odsuń się od niego. Powinieneś stać mniej więcej na długość ręki od bloczka, z napiętą linką. Wyprostowana ręka jest w linii linki.",
+        "Ze stopami na szerokość barków sięgnij drugą ręką w górę i chwyć uchwyt obiema rękami. Ręce pozostają wyprostowane.",
+        "Jednym ruchem pociągnij uchwyt w dół i w poprzek ciała, do przedniego kolana, skręcając tułów.",
+        "Plecy i ręce są proste, a brzuch napięty. Obracaj tylną stopę i uginaj kolana, aby uzyskać pełny zakres ruchu.",
+        "Utrzymując ustawienie i proste ręce, wróć powoli i pod kontrolą do pozycji wyjściowej.",
+        "Powtarzaj do upadku mięśniowego.",
+        "Następnie zmień ustawienie i powtórz ćwiczenie drugą stroną."
+      ]
+    },
+    {
+      "id": "Oblique_Crunches_-_On_The_Floor",
+      "group": "Core",
+      "name_en": "Oblique Crunches - On The Floor",
+      "name_pl": "Brzuszki skośne leżąc na boku",
+      "name_pl_dataset": "Skośne brzuszki - na podłodze",
+      "equipment": "bodyweight",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "Start out by lying on your right side with your legs lying on top of each other. Make sure your knees are bent a little bit.",
+        "Place your left hand behind your head.",
+        "Once you are in this set position, begin by moving your left elbow up as you would perform a normal crunch except this time the main emphasis is on your obliques.",
+        "Crunch as high as you can, hold the contraction for a second and then slowly drop back down into the starting position.",
+        "Remember to breathe in during the eccentric (lowering) part of the exercise and to breathe out during the concentric (elevation) part of the exercise."
+      ],
+      "instructions_pl": [
+        "Połóż się na prawym boku, z nogami ułożonymi jedna na drugiej i lekko ugiętymi kolanami.",
+        "Połóż lewą dłoń za głową.",
+        "Unoś lewy łokieć w górę, jak przy zwykłym brzuszku, ale tym razem pracują głównie mięśnie skośne brzucha.",
+        "Unieś się najwyżej, jak potrafisz, utrzymaj skurcz przez sekundę i powoli wróć do pozycji wyjściowej.",
+        "Wydech wykonuj podczas unoszenia, a wdech podczas opuszczania."
+      ]
+    },
+    {
+      "id": "Dips_-_Triceps_Version",
+      "group": "Conditioning",
+      "name_en": "Dips - Triceps Version",
+      "name_pl": "Pompki na poręczach – wersja na triceps",
+      "name_pl_dataset": "Dipy - wersja na triceps",
+      "equipment": "body only",
+      "equipment_catalog": "body only",
+      "level": "beginner",
+      "instructions_en": [
+        "To get into the starting position, hold your body at arm's length with your arms nearly locked above the bars.",
+        "Now, inhale and slowly lower yourself downward. Your torso should remain upright and your elbows should stay close to your body. This helps to better focus on tricep involvement. Lower yourself until there is a 90 degree angle formed between the upper arm and forearm.",
+        "Then, exhale and push your torso back up using your triceps to bring your body back to the starting position.",
+        "Repeat the movement for the prescribed amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Aby przyjąć pozycję wyjściową, unieś ciało nad poręczami na niemal wyprostowanych rękach.",
+        "Na wdechu powoli opuszczaj ciało. Tułów pozostaje wyprostowany, a łokcie blisko ciała, co lepiej angażuje tricepsy. Schodź, aż ramię i przedramię utworzą kąt prosty.",
+        "Na wydechu wypchnij ciało z powrotem do pozycji wyjściowej pracą tricepsów.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "One-Arm_Kettlebell_Swings",
+      "group": "Conditioning",
+      "name_en": "One-Arm Kettlebell Swings",
+      "name_pl": "Swing kettlebellem jednorącz",
+      "name_pl_dataset": "Huśtawki z kettlebellem na jednej ręce",
+      "equipment": "kettlebell",
+      "equipment_catalog": "kettlebells",
+      "level": "intermediate",
+      "instructions_en": [
+        "Place a kettlebell on the floor about 30 cm in front of you. Stand with your feet slightly wider than shoulder width.",
+        "Keeping your back straight, push your hips back, bend your knees slightly and grab the kettlebell's handle with one hand. Keep the other arm relaxed at your side. This will be your starting position.",
+        "Hike the kettlebell back between your legs, like a snap in American football, as your hips move back.",
+        "Drive your hips forward explosively and squeeze your glutes so the kettlebell swings up in front of you to about chest height. Your arm stays straight and relaxed: the hips drive the movement, not the shoulder. At the top you stand fully upright with your abs braced.",
+        "Let the kettlebell fall and, as it comes down, push your hips back to guide it between your legs into the next repetition. Keep your back straight throughout.",
+        "Complete the recommended number of repetitions, set the kettlebell down in front of you and repeat with the other arm."
+      ],
+      "instructions_pl": [
+        "Postaw kettlebell na podłodze około 30 cm przed sobą. Stań ze stopami nieco szerzej niż na szerokość barków.",
+        "Z prostymi plecami cofnij biodra, lekko ugnij kolana i chwyć kettlebell jedną ręką za rączkę. Drugą rękę trzymaj swobodnie z boku. To pozycja wyjściowa.",
+        "Przeciągnij kettlebell między nogami do tyłu, jak przy podaniu w futbolu amerykańskim, cofając biodra.",
+        "Dynamicznie wypchnij biodra do przodu i napnij pośladki, tak aby kettlebell wzniósł się przed tobą mniej więcej do wysokości klatki piersiowej. Ręka jest prosta i luźna: ruch napędzają biodra, nie bark. Na górze stoisz w pełnym wyproście, z napiętym brzuchem.",
+        "Pozwól kettlebellowi opaść i, gdy znajdzie się nisko, cofnij biodra, aby przeprowadzić go z powrotem między nogami do następnego powtórzenia. Plecy przez cały czas pozostają proste.",
+        "Wykonaj zalecaną liczbę powtórzeń, odstaw kettlebell przed siebie i powtórz drugą ręką."
+      ],
+      "instructions_source": "written for this list: the catalogue has no instructions for this exercise"
+    },
+    {
+      "id": "Rope_Jumping",
+      "group": "Conditioning",
+      "name_en": "Rope Jumping",
+      "name_pl": "Skakanka",
+      "name_pl_dataset": "Skoki na linie",
+      "equipment": "jump rope",
+      "equipment_catalog": "other",
+      "level": "intermediate",
+      "instructions_en": [
+        "Hold an end of the rope in each hand. Position the rope behind you on the ground. Raise your arms up and turn the rope over your head bringing it down in front of you. When it reaches the ground, jump over it. Find a good turning pace that can be maintained. Different speeds and techniques can be used to introduce variation.",
+        "Rope jumping is exciting, challenges your coordination, and requires a lot of energy. A 150 lb person will burn about 350 calories jumping rope for 30 minutes, compared to over 450 calories running."
+      ],
+      "instructions_pl": [
+        "Chwyć końce skakanki w obie ręce, tak aby skakanka leżała na podłodze za tobą. Unieś ręce i przełóż skakankę nad głową do przodu. Gdy dotknie podłogi, przeskocz nad nią. Znajdź tempo, które utrzymasz. Różne prędkości i techniki skakania urozmaicą trening.",
+        "Skakanie na skakance to wymagający wysiłek, który ćwiczy też koordynację."
+      ]
+    },
+    {
+      "id": "Running_Treadmill",
+      "group": "Conditioning",
+      "name_en": "Running, Treadmill",
+      "name_pl": "Bieg na bieżni",
+      "name_pl_dataset": "Bieganie, bieżnia",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+        "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than running outside. A 150 lb person will burn over 450 calories running 8 miles per hour for 30 minutes. Maintain proper posture as you run, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+      ],
+      "instructions_pl": [
+        "Wejdź na bieżnię i wybierz tryb z menu. Większość bieżni ma tryb ręczny i gotowe programy. Zwykle można wpisać wiek i masę ciała, aby oszacować liczbę spalonych kalorii. Intensywność możesz zmieniać, regulując nachylenie.",
+        "Bieżnia jest wygodna, dobrze trenuje układ krążenia i zwykle mniej obciąża stawy niż bieganie na zewnątrz. Podczas biegu utrzymuj prawidłową postawę i trzymaj się poręczy tylko wtedy, gdy to konieczne, na przykład przy schodzeniu z bieżni lub pomiarze tętna."
+      ]
+    },
+    {
+      "id": "Rowing_Stationary",
+      "group": "Conditioning",
+      "name_en": "Rowing, Stationary",
+      "name_pl": "Wiosłowanie na ergometrze",
+      "name_pl_dataset": "Wioślarstwo, stacjonarny",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "intermediate",
+      "instructions_en": [
+        "To begin, seat yourself on the rower. Make sure that your heels are resting comfortably against the base of the foot pedals and that the straps are secured. Select the program that you wish to use, if applicable. Sit up straight and bend forward at the hips.",
+        "There are three phases of movement when using a rower. The first phase is when you come forward on the rower. Your knees are bent and against your chest. Your upper body is leaning slightly forward while still maintaining good posture. Next, push against the foot pedals and extend your legs while bringing your hands to your upper abdominal area, squeezing your shoulders back as you do so. To avoid straining your back, use primarily your leg and hip muscles.",
+        "The recovery phase simply involves straightening your arms, bending the knees, and bringing your body forward again as you transition back into the first phase."
+      ],
+      "instructions_pl": [
+        "Usiądź na ergometrze. Pięty powinny wygodnie opierać się o podstawę podnóżków, a paski muszą być zapięte. W razie potrzeby wybierz program. Usiądź prosto i pochyl się w biodrach do przodu.",
+        "Ruch na ergometrze ma trzy fazy. W pierwszej przesuwasz się do przodu: kolana są ugięte i blisko klatki piersiowej, a tułów lekko pochylony do przodu przy zachowaniu prawidłowej postawy. Następnie odepchnij się od podnóżków, prostując nogi, i przyciągnij dłonie do górnej części brzucha, ściągając barki do tyłu. Aby nie przeciążać pleców, pracuj głównie mięśniami nóg i bioder.",
+        "Faza powrotu polega na wyprostowaniu rąk, ugięciu kolan i przesunięciu ciała z powrotem do przodu, do pierwszej fazy."
+      ]
+    },
+    {
+      "id": "Bicycling_Stationary",
+      "group": "Conditioning",
+      "name_en": "Bicycling, Stationary",
+      "name_pl": "Jazda na rowerze stacjonarnym",
+      "name_pl_dataset": "Jazda na rowerze, stacjonarny",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "beginner",
+      "instructions_en": [
+        "To begin, seat yourself on the bike and adjust the seat to your height.",
+        "Select the desired option from the menu. You may have to start pedaling to turn it on. You can use the manual setting, or you can select a program to use. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. The level of resistance can be changed throughout the workout. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity."
+      ],
+      "instructions_pl": [
+        "Usiądź na rowerze i dopasuj wysokość siodełka do swojego wzrostu.",
+        "Wybierz tryb z menu. Czasem trzeba zacząć pedałować, aby włączyć urządzenie. Możesz użyć trybu ręcznego albo wybrać program. Zwykle można wpisać wiek i masę ciała, aby oszacować liczbę spalonych kalorii. Opór możesz zmieniać w trakcie treningu. Uchwyty mierzą tętno, co pomaga utrzymać właściwą intensywność."
+      ]
+    },
+    {
+      "id": "Farmers_Walk",
+      "group": "Conditioning",
+      "name_en": "Farmer's Walk",
+      "name_pl": "Spacer farmera",
+      "name_pl_dataset": "Spacer Rolnika",
+      "equipment": "farmer's walk handles or heavy dumbbells",
+      "equipment_catalog": "other",
+      "level": "intermediate",
+      "instructions_en": [
+        "There are various implements that can be used for the farmers walk. These can also be performed with heavy dumbbells or short bars if these implements aren't available. Begin by standing between the implements.",
+        "After gripping the handles, lift them up by driving through your heels, keeping your back straight and your head up.",
+        "Walk taking short, quick steps, and don't forget to breathe. Move for a given distance, typically 50-100 feet, as fast as possible."
+      ],
+      "instructions_pl": [
+        "Do spaceru farmera można użyć specjalnych uchwytów, a jeśli ich nie ma, ciężkich hantli lub krótkich gryfów. Stań między nimi.",
+        "Chwyć uchwyty i podnieś je, odpychając się piętami, z prostymi plecami i uniesioną głową.",
+        "Idź krótkimi, szybkimi krokami, nie zapominając o oddychaniu. Pokonaj wyznaczony dystans, zwykle 15–30 m, jak najszybciej."
+      ]
+    },
+    {
+      "id": "Battling_Ropes",
+      "group": "Conditioning",
+      "name_en": "Battling Ropes",
+      "name_pl": "Liny treningowe (battle ropes)",
+      "name_pl_dataset": "Walka z linami",
+      "equipment": "battle ropes",
+      "equipment_catalog": "other",
+      "level": "beginner",
+      "instructions_en": [
+        "For this exercise you will need a heavy rope anchored at its center 15-20 feet away. Standing in front of the rope, take an end in each hand with your arms extended at your side. This will be your starting position.",
+        "Initiate the movement by rapidly raising one arm to shoulder level as quickly as you can.",
+        "As you let that arm drop to the starting position, raise the opposite side.",
+        "Continue alternating your left and right arms, whipping the ropes up and down as fast as you can."
+      ],
+      "instructions_pl": [
+        "Do ćwiczenia potrzebna jest ciężka lina zamocowana środkiem około 5–6 m od ciebie. Stań przodem do miejsca zamocowania i chwyć końce liny w obie ręce, z rękami wyprostowanymi przy bokach. To pozycja wyjściowa.",
+        "Rozpocznij ruch, jak najszybciej unosząc jedną rękę do wysokości barku.",
+        "Opuszczając tę rękę do pozycji wyjściowej, unieś drugą.",
+        "Kontynuuj naprzemiennie lewą i prawą ręką, jak najszybciej wprawiając liny w ruch falowy w górę i w dół."
+      ]
+    },
+    {
+      "id": "Front_Box_Jump",
+      "group": "Conditioning",
+      "name_en": "Front Box Jump",
+      "name_pl": "Wskoki na skrzynię",
+      "name_pl_dataset": "Skok z przodu",
+      "equipment": "plyo box",
+      "equipment_catalog": "other",
+      "level": "beginner",
+      "instructions_en": [
+        "Begin with a box of an appropriate height 1-2 feet in front of you. Stand with your feet should width apart. This will be your starting position.",
+        "Perform a short squat in preparation for jumping, swinging your arms behind you.",
+        "Rebound out of this position, extending through the hips, knees, and ankles to jump as high as possible. Swing your arms forward and up.",
+        "Land on the box with the knees bent, absorbing the impact through the legs. You can jump from the box back to the ground, or preferably step down one leg at a time."
+      ],
+      "instructions_pl": [
+        "Ustaw skrzynię o odpowiedniej wysokości 30–60 cm przed sobą. Stań ze stopami na szerokość barków. To pozycja wyjściowa.",
+        "Wykonaj płytki przysiad przed skokiem, zamachując rękami do tyłu.",
+        "Dynamicznie wybij się z tej pozycji, prostując biodra, kolana i stawy skokowe, i skocz jak najwyżej. Zamachnij rękami do przodu i w górę.",
+        "Wyląduj na skrzyni na ugiętych kolanach, amortyzując lądowanie nogami. Możesz zeskoczyć na podłogę, ale lepiej zejść, stawiając po jednej nodze."
+      ]
+    },
+    {
+      "id": "Freehand_Jump_Squat",
+      "group": "Conditioning",
+      "name_en": "Freehand Jump Squat",
+      "name_pl": "Przysiad z wyskokiem",
+      "name_pl_dataset": "Przysiad z wyskokiem z wolnej ręki",
+      "equipment": "bodyweight",
+      "equipment_catalog": "body only",
+      "level": "intermediate",
+      "instructions_en": [
+        "Cross your arms over your chest.",
+        "With your head up and your back straight, position your feet at shoulder width.",
+        "Keeping your back straight and chest up, squat down as you inhale until your upper thighs are parallel, or lower, to the floor.",
+        "Now pressing mainly with the ball of your feet, jump straight up in the air as high as possible, using the thighs like springs. Exhale during this portion of the movement.",
+        "When you touch the floor again, immediately squat down and jump again.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "instructions_pl": [
+        "Skrzyżuj ręce na klatce piersiowej.",
+        "Z uniesioną głową i prostymi plecami ustaw stopy na szerokość barków.",
+        "Z prostymi plecami i uniesioną klatką piersiową, na wdechu zejdź do przysiadu, aż uda będą równoległe do podłogi lub niżej.",
+        "Na wydechu, odpychając się głównie przednią częścią stóp, wyskocz prosto w górę jak najwyżej, pracując udami jak sprężyną.",
+        "Po wylądowaniu od razu zejdź do przysiadu i wyskocz ponownie.",
+        "Powtórz zalecaną liczbę razy."
+      ]
+    },
+    {
+      "id": "Elliptical_Trainer",
+      "group": "Conditioning",
+      "name_en": "Elliptical Trainer",
+      "name_pl": "Orbitrek",
+      "name_pl_dataset": "Trenażer eliptyczny",
+      "equipment": "machine",
+      "equipment_catalog": "machine",
+      "level": "intermediate",
+      "instructions_en": [
+        "To begin, step onto the elliptical and select the desired option from the menu. Most ellipticals have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+        "The handles can be used to monitor your heart rate to help you stay at an appropriate intensity."
+      ],
+      "instructions_pl": [
+        "Wejdź na orbitrek i wybierz tryb z menu. Większość urządzeń ma tryb ręczny i gotowe programy. Zwykle można wpisać wiek i masę ciała, aby oszacować liczbę spalonych kalorii. Intensywność możesz zmieniać, regulując nachylenie.",
+        "Uchwyty mierzą tętno, co pomaga utrzymać właściwą intensywność."
+      ]
+    }
+  ]
+}
