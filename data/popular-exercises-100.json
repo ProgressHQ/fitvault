@@ -2,7 +2,14 @@
   "description": "100 staple gym and home exercises from the FitVault catalogue, with proposed Polish names and instructions. An editorial pick, not usage data.",
   "source": "trainely_exercises.json (873 exercises, excercises-blob abd6857)",
   "date": "2026-12-28",
-  "status": "Polish names and instructions not yet checked by a native speaker who trains; not used by the app",
+  "use": "Reference content only. The seed and the app do not read it; any use is decided in ProgressHQ/czarymary#527.",
+  "id_check": "node scripts/check-popular-exercises.mjs: every id is a catalogue entry, no repeats, English text matches the catalogue, Polish step counts match. Structure only; it is not the Polish review.",
+  "polish_review": {
+    "status": "not signed off",
+    "reviewer": null,
+    "reviewed_commit": null,
+    "recorded_in": "ProgressHQ/czarymary#527"
+  },
   "fields": {
     "id": "FitVault external_id (the catalogue id)",
     "group": "editorial group",
