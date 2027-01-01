@@ -15,7 +15,7 @@
     "group": "editorial group",
     "name_en": "catalogue name",
     "name_pl": "proposed Polish name",
-    "name_pl_dataset": "Polish name in excercises-blob/excercises_pl.json, kept for comparison",
+    "name_pl_dataset": "Polish name in excercises-blob/excercises_pl.json at commit 2327112 (excercises-blob#2; unreviewed machine translation), kept for comparison",
     "equipment": "clearer equipment label than the catalogue's",
     "equipment_catalog": "catalogue equipment value",
     "level": "catalogue level",
