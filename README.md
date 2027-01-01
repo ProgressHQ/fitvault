@@ -78,6 +78,17 @@ The seed script maps raw exercise fields to FitVault's schema:
 - `equipment` → normalised equipment tags (`BARBELL`, `DUMBBELL`, `BODYWEIGHT`, …)
 - `force` → movement pattern (`PUSH`, `PULL`, `CARRY`)
 
+### Popular exercises
+
+`data/popular-exercises-100.json` lists 100 staple exercises from the catalogue, each with its catalogue id, English and proposed Polish names, and English and proposed Polish instructions. It is reference content: the seed script and the app do not read it yet. The Polish names and instructions still need checking by a native speaker who trains. `name_pl_dataset` keeps the machine-translated name from `excercises_pl.json` (excercises-blob#2, commit `2327112`, made with Google Translate and Claude Haiku and never reviewed) for comparison; 92 of the 100 differ. `instructions_en` is the catalogue text verbatim; `instructions_pl` is written from it step by step, not taken from the catalogue's machine translation. The catalogue has no instructions for One-Arm Kettlebell Swings, so both languages were written for this list (`instructions_source`). What the list is for is an open question in czarymary.
+
+Two separate results apply to it:
+
+- **Catalogue ids (structure):** `node scripts/check-popular-exercises.mjs [path/to/trainely_exercises.json]` checks that every id is a catalogue entry, that no id repeats, that the English name and instructions match the catalogue, and that each Polish instruction list has as many steps as the English one. It passes today. It does not say whether the Polish is right.
+- **Polish editorial sign-off:** `polish_review` in the file. It stays `not signed off` until a native speaker who trains has reviewed the names and instructions. The sign-off records the reviewer and the exact commit reviewed, and is linked from czarymary#527.
+
+No runtime consumer (the seed, the plan builder or anything else) may read this file until both are recorded, and czarymary#527 names the reviewed commit it uses.
+
 ---
 
 ## API routes
